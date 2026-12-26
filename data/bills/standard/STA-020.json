@@ -1,0 +1,88 @@
+{
+ "bill_no": "STA-020",
+ "patient": "Test Patient 20",
+ "admitted": "2026-06-04",
+ "discharged": "2026-06-08",
+ "diagnosis": "Acute gastroenteritis",
+ "sum_insured": 300000,
+ "balance": 150000,
+ "policy_start": "2023-01-03",
+ "problem": "scanned",
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 4,
+   "rate": 4300,
+   "amount": 17200,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 3,
+   "rate": 624,
+   "amount": 1872,
+   "planned_review": false
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 7,
+   "rate": 239,
+   "amount": 1673,
+   "planned_review": false
+  },
+  {
+   "description": "ECG",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 439,
+   "amount": 439,
+   "planned_review": false
+  },
+  {
+   "description": "Telephone Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 238,
+   "amount": 238,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1923,
+   "amount": 1923,
+   "planned_review": false
+  },
+  {
+   "description": "Laboratory Investigations",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 3205,
+   "amount": 3205,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Charges",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 828,
+   "amount": 828,
+   "planned_review": false
+  },
+  {
+   "description": "Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 881,
+   "amount": 881,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 28259,
+ "expected_payable": null,
+ "layout": "ruled"
+}

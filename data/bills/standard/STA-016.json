@@ -1,0 +1,64 @@
+{
+ "bill_no": "STA-016",
+ "patient": "Test Patient 16",
+ "admitted": "2026-10-10",
+ "discharged": "2026-10-15",
+ "diagnosis": "Fracture of left tibia",
+ "sum_insured": 300000,
+ "balance": 150000,
+ "policy_start": "2022-09-22",
+ "problem": "total_mismatch",
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 5,
+   "rate": 4000,
+   "amount": 20000,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 7348,
+   "amount": 7348,
+   "planned_review": false
+  },
+  {
+   "description": "Tab Paracetamol 650mg",
+   "category": "medicine",
+   "qty": 13,
+   "rate": 2,
+   "amount": 26,
+   "planned_review": false
+  },
+  {
+   "description": "MRI Scan",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 5205,
+   "amount": 5205,
+   "planned_review": false
+  },
+  {
+   "description": "Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 739,
+   "amount": 739,
+   "planned_review": false
+  },
+  {
+   "description": "Infusion Pump Charges",
+   "category": "list4",
+   "qty": 2,
+   "rate": 898,
+   "amount": 1796,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 36114,
+ "expected_payable": null,
+ "layout": "grouped"
+}

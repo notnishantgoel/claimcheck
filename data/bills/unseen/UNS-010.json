@@ -1,0 +1,88 @@
+{
+ "bill_no": "UNS-010",
+ "patient": "Test Patient 10",
+ "admitted": "2026-11-17",
+ "discharged": "2026-11-21",
+ "diagnosis": "Acute gastroenteritis",
+ "sum_insured": 200000,
+ "balance": 200000,
+ "policy_start": "2023-04-28",
+ "problem": "supplement",
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 4,
+   "rate": 5900,
+   "amount": 23600,
+   "planned_review": false
+  },
+  {
+   "description": "Dr. visit - ortho",
+   "category": "professional",
+   "qty": 1,
+   "rate": 1127,
+   "amount": 1127,
+   "planned_review": false
+  },
+  {
+   "description": "Drugs & Disposables",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 7820,
+   "amount": 7820,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 5240,
+   "amount": 5240,
+   "planned_review": false
+  },
+  {
+   "description": "Inj. Pantop 40",
+   "category": "medicine",
+   "qty": 7,
+   "rate": 93,
+   "amount": 651,
+   "planned_review": false
+  },
+  {
+   "description": "Bard Parker Blade No. 15",
+   "category": "list3",
+   "qty": 3,
+   "rate": 22,
+   "amount": 66,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 2516,
+   "amount": 2516,
+   "planned_review": false
+  },
+  {
+   "description": "2D Echo Doppler",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 2480,
+   "amount": 2480,
+   "planned_review": false
+  },
+  {
+   "description": "Protein Powder 400g",
+   "category": "supplement",
+   "qty": 1,
+   "rate": 850,
+   "amount": 850,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 44350,
+ "expected_payable": null,
+ "layout": "grouped"
+}

@@ -1,0 +1,88 @@
+{
+ "bill_no": "UNS-007",
+ "patient": "Test Patient 07",
+ "admitted": "2026-11-26",
+ "discharged": "2026-11-28",
+ "diagnosis": "Fracture of left tibia",
+ "sum_insured": 100000,
+ "balance": 100000,
+ "policy_start": "2024-03-26",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 2,
+   "rate": 4400,
+   "amount": 8800,
+   "planned_review": false
+  },
+  {
+   "description": "Assistant Surgeon Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 4347,
+   "amount": 4347,
+   "planned_review": false
+  },
+  {
+   "description": "Tab. Augmentin 625",
+   "category": "medicine",
+   "qty": 3,
+   "rate": 24,
+   "amount": 72,
+   "planned_review": false
+  },
+  {
+   "description": "Serum Creatinine",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 330,
+   "amount": 330,
+   "planned_review": false
+  },
+  {
+   "description": "Adult Diapers",
+   "category": "list1",
+   "qty": 4,
+   "rate": 65,
+   "amount": 260,
+   "planned_review": false
+  },
+  {
+   "description": "Pt Attender Food",
+   "category": "list1",
+   "qty": 1,
+   "rate": 328,
+   "amount": 328,
+   "planned_review": false
+  },
+  {
+   "description": "Urine Container",
+   "category": "list4",
+   "qty": 1,
+   "rate": 56,
+   "amount": 56,
+   "planned_review": false
+  },
+  {
+   "description": "O.T. Rent (Major)",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 18598,
+   "amount": 18598,
+   "planned_review": false
+  },
+  {
+   "description": "Bard Parker Blade No. 15",
+   "category": "list3",
+   "qty": 1,
+   "rate": 20,
+   "amount": 20,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 32811,
+ "expected_payable": 14122.79,
+ "layout": "grouped"
+}

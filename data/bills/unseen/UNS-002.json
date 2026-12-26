@@ -1,0 +1,104 @@
+{
+ "bill_no": "UNS-002",
+ "patient": "Test Patient 02",
+ "admitted": "2026-09-05",
+ "discharged": "2026-09-10",
+ "diagnosis": "Community acquired pneumonia",
+ "sum_insured": 300000,
+ "balance": 40000,
+ "policy_start": "2022-10-04",
+ "problem": "duplicate",
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 5,
+   "rate": 4300,
+   "amount": 21500,
+   "planned_review": false
+  },
+  {
+   "description": "Physiotherapist Session",
+   "category": "professional",
+   "qty": 1,
+   "rate": 712,
+   "amount": 712,
+   "planned_review": false
+  },
+  {
+   "description": "Tab. Augmentin 625",
+   "category": "medicine",
+   "qty": 8,
+   "rate": 22,
+   "amount": 176,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 7553,
+   "amount": 7553,
+   "planned_review": false
+  },
+  {
+   "description": "NS 500ml",
+   "category": "medicine",
+   "qty": 5,
+   "rate": 40,
+   "amount": 200,
+   "planned_review": false
+  },
+  {
+   "description": "DHS Plate with Screws",
+   "category": "implant",
+   "qty": 1,
+   "rate": 22577,
+   "amount": 22577,
+   "planned_review": false
+  },
+  {
+   "description": "Regn. Fee",
+   "category": "list4",
+   "qty": 1,
+   "rate": 177,
+   "amount": 177,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 3165,
+   "amount": 3165,
+   "planned_review": false
+  },
+  {
+   "description": "O.T. Rent (Major)",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 20448,
+   "amount": 20448,
+   "planned_review": false
+  },
+  {
+   "description": "Bard Parker Blade No. 15",
+   "category": "list3",
+   "qty": 1,
+   "rate": 20,
+   "amount": 20,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 7553,
+   "amount": 7553,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 84081,
+ "expected_payable": null,
+ "layout": "plain"
+}

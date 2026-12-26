@@ -1,0 +1,112 @@
+{
+ "bill_no": "STA-012",
+ "patient": "Test Patient 12",
+ "admitted": "2026-09-14",
+ "discharged": "2026-09-17",
+ "diagnosis": "Inguinal hernia",
+ "sum_insured": 100000,
+ "balance": 100000,
+ "policy_start": "2025-11-18",
+ "problem": "waiting_period",
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 3,
+   "rate": 3800,
+   "amount": 11400,
+   "planned_review": false
+  },
+  {
+   "description": "Surgeon Fee",
+   "category": "professional",
+   "qty": 1,
+   "rate": 27763,
+   "amount": 27763,
+   "planned_review": false
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 4,
+   "rate": 145,
+   "amount": 580,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 468,
+   "amount": 468,
+   "planned_review": false
+  },
+  {
+   "description": "Cotton and Gauze",
+   "category": "list3",
+   "qty": 1,
+   "rate": 472,
+   "amount": 472,
+   "planned_review": false
+  },
+  {
+   "description": "Laboratory Investigations",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 4077,
+   "amount": 4077,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Gloves",
+   "category": "list1",
+   "qty": 7,
+   "rate": 66,
+   "amount": 462,
+   "planned_review": false
+  },
+  {
+   "description": "Registration Charges",
+   "category": "list4",
+   "qty": 1,
+   "rate": 406,
+   "amount": 406,
+   "planned_review": false
+  },
+  {
+   "description": "Tab Paracetamol 650mg",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 2,
+   "amount": 2,
+   "planned_review": false
+  },
+  {
+   "description": "Operation Theatre Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 17839,
+   "amount": 17839,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 3259,
+   "amount": 3259,
+   "planned_review": false
+  },
+  {
+   "description": "Attendant Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 546,
+   "amount": 546,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 67274,
+ "expected_payable": null,
+ "layout": "ruled"
+}

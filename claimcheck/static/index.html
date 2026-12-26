@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ClaimCheck</title>
+<style>
+:root{--ink:#1c2b2a;--soft:#5b6b69;--line:#d8dfdd;--paper:#fff;--bg:#f3f6f5;--main:#0f5c55;--hold:#8a5200;--holdbg:#fdf1dc;--no:#a12a2a}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 system-ui,sans-serif;color:var(--ink);background:var(--bg)}
+header{background:var(--main);color:#fff;padding:14px 24px}header b{font-size:19px}header span{opacity:.85;margin-left:10px}
+main{display:grid;grid-template-columns:270px 1fr;gap:24px;max-width:1240px;margin:24px auto;padding:0 24px}
+label{display:block;margin:0 0 10px;color:var(--soft);font-size:13px}
+input,select,button{font:inherit;padding:7px 9px;border:1px solid var(--line);border-radius:5px;background:#fff;color:var(--ink)}
+label input:not([type=checkbox]){width:100%;margin-top:3px}button{cursor:pointer}.primary{background:var(--main);color:#fff;border-color:var(--main)}
+section{background:var(--paper);border:1px solid var(--line);border-radius:8px;padding:20px;min-width:0}
+h2{font-size:16px;margin:0 0 12px}#list{margin-top:24px}#list button{display:flex;justify-content:space-between;width:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;padding:9px 2px;text-align:left;background:none}
+.sums{display:flex;gap:36px;flex-wrap:wrap;margin:8px 0 18px}.sums div{color:var(--soft);font-size:13px}.sums b{display:block;font-size:24px;color:var(--ink);font-variant-numeric:tabular-nums}
+.wrap{overflow-x:auto}table{border-collapse:collapse;width:100%}th{text-align:left;font-size:13px;color:var(--soft);font-weight:500}
+th,td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.review{background:var(--holdbg)}.s-review{color:var(--hold);font-weight:600}.s-reject{color:var(--no)}small{color:var(--soft);display:block}
+.act{display:flex;gap:6px;flex-wrap:wrap;margin-top:7px;align-items:center}.act label{margin:0}.hold{background:var(--holdbg);padding:12px 14px;border-radius:6px;margin-bottom:12px}
+#log{margin:0;padding-left:18px}.err{color:var(--no)}h3{font-size:14px;margin:22px 0 8px}
+@media(max-width:800px){main{grid-template-columns:1fr;padding:0 12px}}
+</style>
+<header><b>ClaimCheck</b><span>Hospital bill against policy, line by line</span></header>
+<main>
+<div><form id="form"><h2>Check a bill</h2>
+<label>Bill (PDF)<input type="file" name="file" accept="application/pdf" required></label>
+<label>Sum insured (Rs.)<input type="number" name="sum_insured" value="300000" min="1" required></label>
+<label>Cover left this year (Rs.)<input type="number" name="balance" value="300000" min="0" required></label>
+<label>Policy start date<input type="date" name="policy_start" value="2023-04-01" required></label>
+<label>Your name, for the record<input name="reviewer" value="Reviewer"></label>
+<button class="primary">Check bill</button><p class="err" id="error" role="alert"></p></form>
+<div id="list"></div></div>
+<section id="claim"><h2>No bill open</h2><p>Upload a bill to see what is payable and why. Use the made-up bills in <code>data/bills</code>.</p></section>
+</main>
+<script>
+const $=s=>document.querySelector(s), el=(tag,text,cls)=>{const e=document.createElement(tag);if(text!=null)e.textContent=text;if(cls)e.className=cls;return e}
+const rs=p=>(p<0?'− ':'')+'Rs. '+(Math.abs(p)/100).toLocaleString('en-IN',{minimumFractionDigits:2,maximumFractionDigits:2})
+const words={pay:'Pay',cut:'Pay part',reject:'Not covered',review:'Needs a person'}
+const states={decided:'Decided',needs_review:'Needs review',rejected:'Rejected'}
+async function call(url,options){const r=await fetch(url,options),body=await r.json();if(!r.ok)throw Error(typeof body.detail=='string'?body.detail:'Please check the form.');return body}
+async function run(job){$('#error').textContent='';try{await job()}catch(e){$('#error').textContent=e.message}}
+async function list(){const box=$('#list');box.replaceChildren(el('h2','Bills'));for(const c of await call('/api/claims')){const b=el('button');b.append(el('span',c.bill_no),el('span',states[c.state],c.state=='needs_review'?'s-review':''));b.onclick=()=>run(async()=>show(await call('/api/claims/'+c.id)));box.append(b)}}
+function decide(c,target,action,value,remember){run(async()=>{show(await call(`/api/claims/${c.id}/decisions`,{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({target:String(target),action,value,remember:!!remember,reviewer:$('[name=reviewer]').value})}));list()})}
+function show(c){const r=c.result,box=$('#claim');box.replaceChildren(el('h2',`${c.bill.bill_no||c.filename}: ${states[r.state]}`),el('small',[c.bill.patient,c.bill.diagnosis,c.policy].filter(Boolean).join(' · ')))
+const sums=el('div',null,'sums');const add=(t,v)=>{const d=el('div',t);d.prepend(el('b',rs(v)));sums.append(d)};add('billed',r.billed);add('payable now',r.payable);if(r.state=='needs_review')add('at most, if every held item is allowed',r.payable_if_all_held_lines_pass);box.append(sums)
+for(const h of r.claim_holds){const d=el('div',h.reason,'hold');if(h.clause)d.append(el('small','Clause '+h.clause));const a=el('div',null,'act');for(const [t,x] of [['Continue the claim','waive'],['Reject the claim','uphold']]){const b=el('button',t);b.onclick=()=>decide(c,h.key,x);a.append(b)}d.append(a);box.append(d)}
+const wrap=el('div',null,'wrap'),table=el('table'),head=el('tr');for(const [t,k] of [['Item'],['Billed','n'],['Allowed','n'],['Decision and reason']])head.append(el('th',t,k));table.append(head)
+for(const v of r.verdicts){const tr=el('tr',null,v.status=='review'?'review':'');tr.append(el('td',v.description),el('td',rs(v.billed),'n'),el('td',v.status=='review'?'on hold':rs(v.allowed),'n'));const td=el('td');td.append(el('span',words[v.status],'s-'+v.status),el('div',v.reason));if(v.clause)td.append(el('small','Clause '+v.clause))
+if(v.status=='review'){const a=el('div',null,'act'),s=el('select');s.setAttribute('aria-label','What is this item?');s.append(new Option('This is a…',''));for(const [k,t] of Object.entries(c.labels))s.append(new Option(t,k));if(c.labels[v.category])s.value=v.category
+const m=el('input');m.type='checkbox';m.checked=true;const ml=el('label',' remember this wording');ml.prepend(m);const ok=el('button','Confirm','primary');ok.onclick=()=>s.value&&decide(c,v.number,'treat_as',s.value,v.category=='unknown'&&m.checked)
+const amt=el('input');amt.type='number';amt.min=0;amt.placeholder='Rs. allowed';amt.style.width='110px';amt.setAttribute('aria-label','Allowed amount');const set=el('button','Set amount');set.onclick=()=>amt.value!==''&&decide(c,v.number,'amount',Math.round(amt.value*100))
+const no=el('button','Reject');no.onclick=()=>decide(c,v.number,'reject');a.append(s,ok,amt,set,no);if(v.category=='unknown')a.append(ml);td.append(a)}tr.append(td);table.append(tr)}
+wrap.append(table);box.append(wrap,el('h3','How the total was worked out'));const t2=el('table');for(const x of r.adjustments){const tr=el('tr'),td=el('td',x.label);if(x.clause)td.append(el('small','Clause '+x.clause));tr.append(td,el('td',rs(x.amount),'n'));t2.append(tr)}box.append(t2,el('h3','Record'));const ol=el('ol');ol.id='log';for(const x of c.log)ol.append(el('li',`${x.at.replace('T',' ').slice(0,16)} UTC, ${x.who}: ${x.event}`));box.append(ol)}
+$('#form').onsubmit=e=>{e.preventDefault();run(async()=>{const f=new FormData(e.target);f.delete('reviewer');show(await call('/api/claims',{method:'POST',body:f}));list()})}
+run(list)
+</script>
+</html>

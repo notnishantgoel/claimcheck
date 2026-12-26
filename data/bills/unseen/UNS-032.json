@@ -1,0 +1,80 @@
+{
+ "bill_no": "UNS-032",
+ "patient": "Test Patient 32",
+ "admitted": "2026-06-10",
+ "discharged": "2026-06-16",
+ "diagnosis": "Inguinal hernia",
+ "sum_insured": 200000,
+ "balance": 200000,
+ "policy_start": "2025-08-14",
+ "problem": "waiting_period",
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 6,
+   "rate": 2200,
+   "amount": 13200,
+   "planned_review": false
+  },
+  {
+   "description": "RMO Round Charges",
+   "category": "professional",
+   "qty": 3,
+   "rate": 455,
+   "amount": 1365,
+   "planned_review": false
+  },
+  {
+   "description": "Tab. Augmentin 625",
+   "category": "medicine",
+   "qty": 14,
+   "rate": 30,
+   "amount": 420,
+   "planned_review": false
+  },
+  {
+   "description": "Serum Creatinine",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 364,
+   "amount": 728,
+   "planned_review": false
+  },
+  {
+   "description": "Drug Eluting Stent",
+   "category": "implant",
+   "qty": 1,
+   "rate": 32431,
+   "amount": 32431,
+   "planned_review": false
+  },
+  {
+   "description": "N95 Mask",
+   "category": "list1",
+   "qty": 2,
+   "rate": 73,
+   "amount": 146,
+   "planned_review": false
+  },
+  {
+   "description": "Regn. Fee",
+   "category": "list4",
+   "qty": 1,
+   "rate": 236,
+   "amount": 236,
+   "planned_review": false
+  },
+  {
+   "description": "Inj. Pantop 40",
+   "category": "medicine",
+   "qty": 2,
+   "rate": 57,
+   "amount": 114,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 48640,
+ "expected_payable": null,
+ "layout": "plain"
+}

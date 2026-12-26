@@ -1,0 +1,112 @@
+{
+ "bill_no": "UNS-004",
+ "patient": "Test Patient 04",
+ "admitted": "2026-10-06",
+ "discharged": "2026-10-10",
+ "diagnosis": "Community acquired pneumonia",
+ "sum_insured": 300000,
+ "balance": 300000,
+ "policy_start": "2023-07-07",
+ "problem": "bad_multiplication",
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 4,
+   "rate": 6200,
+   "amount": 24800,
+   "planned_review": false
+  },
+  {
+   "description": "RMO Round Charges",
+   "category": "professional",
+   "qty": 4,
+   "rate": 506,
+   "amount": 2024,
+   "planned_review": false
+  },
+  {
+   "description": "Inj. Pantop 40",
+   "category": "medicine",
+   "qty": 6,
+   "rate": 75,
+   "amount": 450,
+   "planned_review": false
+  },
+  {
+   "description": "Haemogram",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 363,
+   "amount": 363,
+   "planned_review": false
+  },
+  {
+   "description": "Assistant Surgeon Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 7650,
+   "amount": 7650,
+   "planned_review": false
+  },
+  {
+   "description": "Gauze swab 10x10",
+   "category": "list3",
+   "qty": 9,
+   "rate": 30,
+   "amount": 270,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1560,
+   "amount": 1560,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Care per day",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 327,
+   "amount": 327,
+   "planned_review": false
+  },
+  {
+   "description": "Tab. Augmentin 625",
+   "category": "medicine",
+   "qty": 12,
+   "rate": 22,
+   "amount": 264,
+   "planned_review": false
+  },
+  {
+   "description": "O.T. Rent (Major)",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 12946,
+   "amount": 12946,
+   "planned_review": false
+  },
+  {
+   "description": "Pt Attender Food",
+   "category": "list1",
+   "qty": 2,
+   "rate": 312,
+   "amount": 624,
+   "planned_review": false
+  },
+  {
+   "description": "Syrup Paracetamol",
+   "category": "medicine",
+   "qty": 3,
+   "rate": 120,
+   "amount": 460,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 51738,
+ "expected_payable": null,
+ "layout": "grouped"
+}

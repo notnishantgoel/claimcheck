@@ -1,0 +1,80 @@
+{
+ "bill_no": "STA-025",
+ "patient": "Test Patient 25",
+ "admitted": "2026-01-28",
+ "discharged": "2026-02-02",
+ "diagnosis": "Acute appendicitis",
+ "sum_insured": 500000,
+ "balance": 250000,
+ "policy_start": "2022-04-22",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 5,
+   "rate": 4000,
+   "amount": 20000,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 4,
+   "rate": 1152,
+   "amount": 4608,
+   "planned_review": false
+  },
+  {
+   "description": "Tab Paracetamol 650mg",
+   "category": "medicine",
+   "qty": 10,
+   "rate": 4,
+   "amount": 40,
+   "planned_review": false
+  },
+  {
+   "description": "ECG",
+   "category": "diagnostics",
+   "qty": 3,
+   "rate": 420,
+   "amount": 1260,
+   "planned_review": false
+  },
+  {
+   "description": "Registration Charges",
+   "category": "list4",
+   "qty": 1,
+   "rate": 296,
+   "amount": 296,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 774,
+   "amount": 1548,
+   "planned_review": false
+  },
+  {
+   "description": "Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 617,
+   "amount": 617,
+   "planned_review": false
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 10,
+   "rate": 210,
+   "amount": 2100,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 30469,
+ "expected_payable": 28945.55,
+ "layout": "grouped"
+}

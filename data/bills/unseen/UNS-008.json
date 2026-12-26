@@ -1,0 +1,104 @@
+{
+ "bill_no": "UNS-008",
+ "patient": "Test Patient 08",
+ "admitted": "2026-05-18",
+ "discharged": "2026-05-24",
+ "diagnosis": "Fracture of left tibia",
+ "sum_insured": 200000,
+ "balance": 100000,
+ "policy_start": "2022-04-09",
+ "problem": "cosmetic",
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 6,
+   "rate": 2600,
+   "amount": 15600,
+   "planned_review": false
+  },
+  {
+   "description": "ICU Charges",
+   "category": "icu",
+   "qty": 2,
+   "rate": 7000,
+   "amount": 14000,
+   "planned_review": false
+  },
+  {
+   "description": "RMO Round Charges",
+   "category": "professional",
+   "qty": 3,
+   "rate": 558,
+   "amount": 1674,
+   "planned_review": false
+  },
+  {
+   "description": "Inj. Pantop 40",
+   "category": "medicine",
+   "qty": 5,
+   "rate": 52,
+   "amount": 260,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 6484,
+   "amount": 6484,
+   "planned_review": false
+  },
+  {
+   "description": "Welcome / Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 643,
+   "amount": 643,
+   "planned_review": false
+  },
+  {
+   "description": "2D Echo Doppler",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 1742,
+   "amount": 1742,
+   "planned_review": false
+  },
+  {
+   "description": "Gauze swab 10x10",
+   "category": "list3",
+   "qty": 10,
+   "rate": 26,
+   "amount": 260,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Care per day",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 788,
+   "amount": 788,
+   "planned_review": false
+  },
+  {
+   "description": "Minor Procedure Room",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 3239,
+   "amount": 3239,
+   "planned_review": false
+  },
+  {
+   "description": "Cosmetic Scar Revision",
+   "category": "cosmetic",
+   "qty": 1,
+   "rate": 15000,
+   "amount": 15000,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 59690,
+ "expected_payable": null,
+ "layout": "plain"
+}

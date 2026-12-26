@@ -1,0 +1,104 @@
+{
+ "bill_no": "UNS-038",
+ "patient": "Test Patient 38",
+ "admitted": "2026-09-23",
+ "discharged": "2026-09-25",
+ "diagnosis": "Community acquired pneumonia",
+ "sum_insured": 200000,
+ "balance": 200000,
+ "policy_start": "2022-10-31",
+ "problem": "two_room_rates",
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 2,
+   "rate": 7300,
+   "amount": 14600,
+   "planned_review": false
+  },
+  {
+   "description": "Room Rent - Deluxe Room",
+   "category": "room",
+   "qty": 1,
+   "rate": 8800,
+   "amount": 8800,
+   "planned_review": false
+  },
+  {
+   "description": "Dr. visit - ortho",
+   "category": "professional",
+   "qty": 4,
+   "rate": 1105,
+   "amount": 4420,
+   "planned_review": true
+  },
+  {
+   "description": "Inj. Pantop 40",
+   "category": "medicine",
+   "qty": 5,
+   "rate": 59,
+   "amount": 295,
+   "planned_review": false
+  },
+  {
+   "description": "Serum Creatinine",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 230,
+   "amount": 230,
+   "planned_review": false
+  },
+  {
+   "description": "Gloves Exam (pair)",
+   "category": "list1",
+   "qty": 13,
+   "rate": 17,
+   "amount": 221,
+   "planned_review": false
+  },
+  {
+   "description": "Bard Parker Blade No. 15",
+   "category": "list3",
+   "qty": 1,
+   "rate": 32,
+   "amount": 32,
+   "planned_review": true
+  },
+  {
+   "description": "NS 500ml",
+   "category": "medicine",
+   "qty": 7,
+   "rate": 75,
+   "amount": 525,
+   "planned_review": false
+  },
+  {
+   "description": "Haemogram",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 340,
+   "amount": 680,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 3033,
+   "amount": 3033,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Care per day",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 749,
+   "amount": 749,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 33585,
+ "expected_payable": null,
+ "layout": "plain"
+}

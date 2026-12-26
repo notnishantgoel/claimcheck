@@ -1,0 +1,96 @@
+{
+ "bill_no": "UNS-024",
+ "patient": "Test Patient 24",
+ "admitted": "2026-11-12",
+ "discharged": "2026-11-15",
+ "diagnosis": "Dengue fever",
+ "sum_insured": 200000,
+ "balance": 200000,
+ "policy_start": "2024-02-29",
+ "problem": "bad_multiplication",
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 3,
+   "rate": 5500,
+   "amount": 16500,
+   "planned_review": false
+  },
+  {
+   "description": "Assistant Surgeon Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 6149,
+   "amount": 6149,
+   "planned_review": false
+  },
+  {
+   "description": "Tab. Augmentin 625",
+   "category": "medicine",
+   "qty": 7,
+   "rate": 31,
+   "amount": 217,
+   "planned_review": false
+  },
+  {
+   "description": "Haemogram",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 436,
+   "amount": 872,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Care per day",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 696,
+   "amount": 696,
+   "planned_review": false
+  },
+  {
+   "description": "Welcome / Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 531,
+   "amount": 531,
+   "planned_review": false
+  },
+  {
+   "description": "Urine Container",
+   "category": "list4",
+   "qty": 2,
+   "rate": 42,
+   "amount": 84,
+   "planned_review": false
+  },
+  {
+   "description": "Inj. Pantop 40",
+   "category": "medicine",
+   "qty": 8,
+   "rate": 113,
+   "amount": 904,
+   "planned_review": false
+  },
+  {
+   "description": "DHS Plate with Screws",
+   "category": "implant",
+   "qty": 1,
+   "rate": 20227,
+   "amount": 20227,
+   "planned_review": false
+  },
+  {
+   "description": "Syrup Paracetamol",
+   "category": "medicine",
+   "qty": 3,
+   "rate": 120,
+   "amount": 460,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 46640,
+ "expected_payable": null,
+ "layout": "ruled"
+}

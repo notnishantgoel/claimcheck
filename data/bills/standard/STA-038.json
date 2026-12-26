@@ -1,0 +1,112 @@
+{
+ "bill_no": "STA-038",
+ "patient": "Test Patient 38",
+ "admitted": "2026-08-03",
+ "discharged": "2026-08-08",
+ "diagnosis": "Acute gastroenteritis",
+ "sum_insured": 500000,
+ "balance": 500000,
+ "policy_start": "2023-07-21",
+ "problem": "two_room_rates",
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 5,
+   "rate": 10400,
+   "amount": 52000,
+   "planned_review": false
+  },
+  {
+   "description": "Room Rent - Deluxe Room",
+   "category": "room",
+   "qty": 1,
+   "rate": 11900,
+   "amount": 11900,
+   "planned_review": false
+  },
+  {
+   "description": "Surgeon Fee",
+   "category": "professional",
+   "qty": 1,
+   "rate": 18232,
+   "amount": 18232,
+   "planned_review": true
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 7,
+   "rate": 212,
+   "amount": 1484,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 560,
+   "amount": 1120,
+   "planned_review": false
+  },
+  {
+   "description": "ECG",
+   "category": "diagnostics",
+   "qty": 3,
+   "rate": 346,
+   "amount": 1038,
+   "planned_review": false
+  },
+  {
+   "description": "Attendant Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 443,
+   "amount": 443,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 7320,
+   "amount": 7320,
+   "planned_review": true
+  },
+  {
+   "description": "Registration Charges",
+   "category": "list4",
+   "qty": 1,
+   "rate": 464,
+   "amount": 464,
+   "planned_review": true
+  },
+  {
+   "description": "Implant - Titanium Plate",
+   "category": "implant",
+   "qty": 1,
+   "rate": 31141,
+   "amount": 31141,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Charges",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 520,
+   "amount": 520,
+   "planned_review": false
+  },
+  {
+   "description": "Operation Theatre Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 6803,
+   "amount": 6803,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 132465,
+ "expected_payable": null,
+ "layout": "plain"
+}

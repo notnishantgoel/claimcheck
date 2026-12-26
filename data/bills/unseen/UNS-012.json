@@ -1,0 +1,88 @@
+{
+ "bill_no": "UNS-012",
+ "patient": "Test Patient 12",
+ "admitted": "2026-11-02",
+ "discharged": "2026-11-05",
+ "diagnosis": "Inguinal hernia",
+ "sum_insured": 200000,
+ "balance": 200000,
+ "policy_start": "2026-01-06",
+ "problem": "waiting_period",
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 3,
+   "rate": 2600,
+   "amount": 7800,
+   "planned_review": false
+  },
+  {
+   "description": "ICU Charges",
+   "category": "icu",
+   "qty": 2,
+   "rate": 8500,
+   "amount": 17000,
+   "planned_review": false
+  },
+  {
+   "description": "Dr. visit - ortho",
+   "category": "professional",
+   "qty": 1,
+   "rate": 1380,
+   "amount": 1380,
+   "planned_review": false
+  },
+  {
+   "description": "Drugs & Disposables",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 5922,
+   "amount": 5922,
+   "planned_review": false
+  },
+  {
+   "description": "Serum Creatinine",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 262,
+   "amount": 262,
+   "planned_review": false
+  },
+  {
+   "description": "Welcome / Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 458,
+   "amount": 458,
+   "planned_review": false
+  },
+  {
+   "description": "Physiotherapist Session",
+   "category": "professional",
+   "qty": 1,
+   "rate": 736,
+   "amount": 736,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1226,
+   "amount": 1226,
+   "planned_review": false
+  },
+  {
+   "description": "Gloves Exam (pair)",
+   "category": "list1",
+   "qty": 17,
+   "rate": 27,
+   "amount": 459,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 35243,
+ "expected_payable": null,
+ "layout": "ruled"
+}

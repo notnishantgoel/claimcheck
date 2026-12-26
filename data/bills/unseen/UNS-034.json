@@ -1,0 +1,88 @@
+{
+ "bill_no": "UNS-034",
+ "patient": "Test Patient 34",
+ "admitted": "2026-07-07",
+ "discharged": "2026-07-10",
+ "diagnosis": "Acute appendicitis",
+ "sum_insured": 500000,
+ "balance": 250000,
+ "policy_start": "2026-06-25",
+ "problem": "first_30_days",
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 3,
+   "rate": 2700,
+   "amount": 8100,
+   "planned_review": false
+  },
+  {
+   "description": "Physiotherapist Session",
+   "category": "professional",
+   "qty": 3,
+   "rate": 721,
+   "amount": 2163,
+   "planned_review": false
+  },
+  {
+   "description": "Tab. Augmentin 625",
+   "category": "medicine",
+   "qty": 13,
+   "rate": 27,
+   "amount": 351,
+   "planned_review": false
+  },
+  {
+   "description": "Serum Creatinine",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 272,
+   "amount": 544,
+   "planned_review": false
+  },
+  {
+   "description": "Regn. Fee",
+   "category": "list4",
+   "qty": 1,
+   "rate": 370,
+   "amount": 370,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1731,
+   "amount": 1731,
+   "planned_review": false
+  },
+  {
+   "description": "Drugs & Disposables",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 8133,
+   "amount": 8133,
+   "planned_review": false
+  },
+  {
+   "description": "Assistant Surgeon Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 4393,
+   "amount": 4393,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Care per day",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 301,
+   "amount": 301,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 26086,
+ "expected_payable": null,
+ "layout": "grouped"
+}

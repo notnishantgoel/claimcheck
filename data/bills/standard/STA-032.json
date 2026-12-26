@@ -1,0 +1,96 @@
+{
+ "bill_no": "STA-032",
+ "patient": "Test Patient 32",
+ "admitted": "2026-11-04",
+ "discharged": "2026-11-06",
+ "diagnosis": "Inguinal hernia",
+ "sum_insured": 300000,
+ "balance": 40000,
+ "policy_start": "2026-01-08",
+ "problem": "waiting_period",
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 2,
+   "rate": 3500,
+   "amount": 7000,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 6203,
+   "amount": 6203,
+   "planned_review": false
+  },
+  {
+   "description": "Pharmacy Charges",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 11215,
+   "amount": 11215,
+   "planned_review": false
+  },
+  {
+   "description": "MRI Scan",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 6525,
+   "amount": 6525,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Charges",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 608,
+   "amount": 608,
+   "planned_review": false
+  },
+  {
+   "description": "Operation Theatre Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 15071,
+   "amount": 15071,
+   "planned_review": false
+  },
+  {
+   "description": "Laboratory Investigations",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 1524,
+   "amount": 1524,
+   "planned_review": false
+  },
+  {
+   "description": "Implant - Titanium Plate",
+   "category": "implant",
+   "qty": 1,
+   "rate": 14971,
+   "amount": 14971,
+   "planned_review": false
+  },
+  {
+   "description": "Surgeon Fee",
+   "category": "professional",
+   "qty": 1,
+   "rate": 25604,
+   "amount": 25604,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1557,
+   "amount": 1557,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 90278,
+ "expected_payable": null,
+ "layout": "plain"
+}

@@ -1,0 +1,120 @@
+{
+ "bill_no": "STA-006",
+ "patient": "Test Patient 06",
+ "admitted": "2026-06-12",
+ "discharged": "2026-06-15",
+ "diagnosis": "Community acquired pneumonia",
+ "sum_insured": 100000,
+ "balance": 100000,
+ "policy_start": "2022-11-09",
+ "problem": "mystery_item",
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 3,
+   "rate": 1100,
+   "amount": 3300,
+   "planned_review": false
+  },
+  {
+   "description": "ICU Charges",
+   "category": "icu",
+   "qty": 3,
+   "rate": 10000,
+   "amount": 30000,
+   "planned_review": false
+  },
+  {
+   "description": "Surgeon Fee",
+   "category": "professional",
+   "qty": 1,
+   "rate": 36829,
+   "amount": 36829,
+   "planned_review": false
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 6,
+   "rate": 189,
+   "amount": 1134,
+   "planned_review": false
+  },
+  {
+   "description": "ECG",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 368,
+   "amount": 736,
+   "planned_review": false
+  },
+  {
+   "description": "Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 617,
+   "amount": 617,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 7939,
+   "amount": 7939,
+   "planned_review": false
+  },
+  {
+   "description": "Registration Charges",
+   "category": "list4",
+   "qty": 1,
+   "rate": 690,
+   "amount": 690,
+   "planned_review": false
+  },
+  {
+   "description": "Operation Theatre Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 21934,
+   "amount": 21934,
+   "planned_review": false
+  },
+  {
+   "description": "Telephone Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 194,
+   "amount": 194,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Blades",
+   "category": "list3",
+   "qty": 2,
+   "rate": 146,
+   "amount": 292,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 2602,
+   "amount": 2602,
+   "planned_review": false
+  },
+  {
+   "description": "Service Fee B",
+   "category": "unknown",
+   "qty": 1,
+   "rate": 2500,
+   "amount": 2500,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 108767,
+ "expected_payable": null,
+ "layout": "ruled"
+}

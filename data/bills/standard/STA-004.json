@@ -1,0 +1,96 @@
+{
+ "bill_no": "STA-004",
+ "patient": "Test Patient 04",
+ "admitted": "2026-03-19",
+ "discharged": "2026-03-24",
+ "diagnosis": "Community acquired pneumonia",
+ "sum_insured": 500000,
+ "balance": 500000,
+ "policy_start": "2022-04-07",
+ "problem": "bad_multiplication",
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 5,
+   "rate": 2900,
+   "amount": 14500,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 11226,
+   "amount": 11226,
+   "planned_review": false
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 10,
+   "rate": 110,
+   "amount": 1100,
+   "planned_review": false
+  },
+  {
+   "description": "ECG",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 276,
+   "amount": 276,
+   "planned_review": false
+  },
+  {
+   "description": "Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 824,
+   "amount": 824,
+   "planned_review": false
+  },
+  {
+   "description": "MRI Scan",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 8030,
+   "amount": 8030,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Blades",
+   "category": "list3",
+   "qty": 3,
+   "rate": 113,
+   "amount": 339,
+   "planned_review": false
+  },
+  {
+   "description": "Tab Paracetamol 650mg",
+   "category": "medicine",
+   "qty": 16,
+   "rate": 4,
+   "amount": 64,
+   "planned_review": false
+  },
+  {
+   "description": "Registration Charges",
+   "category": "list4",
+   "qty": 1,
+   "rate": 264,
+   "amount": 264,
+   "planned_review": false
+  },
+  {
+   "description": "Syrup Paracetamol",
+   "category": "medicine",
+   "qty": 3,
+   "rate": 120,
+   "amount": 460,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 37083,
+ "expected_payable": null,
+ "layout": "grouped"
+}

@@ -1,0 +1,80 @@
+{
+ "bill_no": "UNS-014",
+ "patient": "Test Patient 14",
+ "admitted": "2026-07-09",
+ "discharged": "2026-07-13",
+ "diagnosis": "Community acquired pneumonia",
+ "sum_insured": 500000,
+ "balance": 250000,
+ "policy_start": "2026-06-27",
+ "problem": "first_30_days",
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 4,
+   "rate": 2600,
+   "amount": 10400,
+   "planned_review": false
+  },
+  {
+   "description": "RMO Round Charges",
+   "category": "professional",
+   "qty": 3,
+   "rate": 359,
+   "amount": 1077,
+   "planned_review": false
+  },
+  {
+   "description": "Tab. Augmentin 625",
+   "category": "medicine",
+   "qty": 3,
+   "rate": 27,
+   "amount": 81,
+   "planned_review": false
+  },
+  {
+   "description": "2D Echo Doppler",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 2722,
+   "amount": 2722,
+   "planned_review": false
+  },
+  {
+   "description": "N95 Mask",
+   "category": "list1",
+   "qty": 1,
+   "rate": 82,
+   "amount": 82,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 2987,
+   "amount": 2987,
+   "planned_review": false
+  },
+  {
+   "description": "Gloves Exam (pair)",
+   "category": "list1",
+   "qty": 13,
+   "rate": 15,
+   "amount": 195,
+   "planned_review": false
+  },
+  {
+   "description": "Inj. Pantop 40",
+   "category": "medicine",
+   "qty": 3,
+   "rate": 96,
+   "amount": 288,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 17832,
+ "expected_payable": null,
+ "layout": "plain"
+}

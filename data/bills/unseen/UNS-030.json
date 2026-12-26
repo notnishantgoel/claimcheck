@@ -1,0 +1,120 @@
+{
+ "bill_no": "UNS-030",
+ "patient": "Test Patient 30",
+ "admitted": "2026-10-17",
+ "discharged": "2026-10-19",
+ "diagnosis": "Acute gastroenteritis",
+ "sum_insured": 100000,
+ "balance": 40000,
+ "policy_start": "2023-04-15",
+ "problem": "supplement",
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 2,
+   "rate": 1200,
+   "amount": 2400,
+   "planned_review": false
+  },
+  {
+   "description": "ICU Charges",
+   "category": "icu",
+   "qty": 1,
+   "rate": 9000,
+   "amount": 9000,
+   "planned_review": false
+  },
+  {
+   "description": "Assistant Surgeon Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 6552,
+   "amount": 6552,
+   "planned_review": false
+  },
+  {
+   "description": "Drugs & Disposables",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 8773,
+   "amount": 8773,
+   "planned_review": false
+  },
+  {
+   "description": "2D Echo Doppler",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 2873,
+   "amount": 2873,
+   "planned_review": false
+  },
+  {
+   "description": "NS 500ml",
+   "category": "medicine",
+   "qty": 6,
+   "rate": 46,
+   "amount": 276,
+   "planned_review": false
+  },
+  {
+   "description": "Regn. Fee",
+   "category": "list4",
+   "qty": 1,
+   "rate": 295,
+   "amount": 295,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Care per day",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 567,
+   "amount": 567,
+   "planned_review": false
+  },
+  {
+   "description": "N95 Mask",
+   "category": "list1",
+   "qty": 3,
+   "rate": 61,
+   "amount": 183,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1632,
+   "amount": 1632,
+   "planned_review": false
+  },
+  {
+   "description": "Suturing Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 1987,
+   "amount": 1987,
+   "planned_review": false
+  },
+  {
+   "description": "DHS Plate with Screws",
+   "category": "implant",
+   "qty": 1,
+   "rate": 17115,
+   "amount": 17115,
+   "planned_review": false
+  },
+  {
+   "description": "Protein Powder 400g",
+   "category": "supplement",
+   "qty": 1,
+   "rate": 850,
+   "amount": 850,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 52503,
+ "expected_payable": null,
+ "layout": "ruled"
+}

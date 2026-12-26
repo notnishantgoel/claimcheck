@@ -1,0 +1,104 @@
+{
+ "bill_no": "STA-009",
+ "patient": "Test Patient 09",
+ "admitted": "2026-02-14",
+ "discharged": "2026-02-17",
+ "diagnosis": "Acute appendicitis",
+ "sum_insured": 500000,
+ "balance": 500000,
+ "policy_start": "2022-11-17",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 3,
+   "rate": 8400,
+   "amount": 25200,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 5747,
+   "amount": 5747,
+   "planned_review": false
+  },
+  {
+   "description": "Pharmacy Charges",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 4439,
+   "amount": 4439,
+   "planned_review": false
+  },
+  {
+   "description": "MRI Scan",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 6072,
+   "amount": 6072,
+   "planned_review": false
+  },
+  {
+   "description": "Cotton and Gauze",
+   "category": "list3",
+   "qty": 2,
+   "rate": 358,
+   "amount": 716,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Gloves",
+   "category": "list1",
+   "qty": 1,
+   "rate": 68,
+   "amount": 68,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 2327,
+   "amount": 2327,
+   "planned_review": false
+  },
+  {
+   "description": "Thermometer",
+   "category": "list1",
+   "qty": 1,
+   "rate": 177,
+   "amount": 177,
+   "planned_review": false
+  },
+  {
+   "description": "Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 335,
+   "amount": 335,
+   "planned_review": false
+  },
+  {
+   "description": "Registration Charges",
+   "category": "list4",
+   "qty": 1,
+   "rate": 551,
+   "amount": 551,
+   "planned_review": false
+  },
+  {
+   "description": "Operation Theatre Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 10871,
+   "amount": 10871,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 56503,
+ "expected_payable": 36248.99,
+ "layout": "ruled"
+}

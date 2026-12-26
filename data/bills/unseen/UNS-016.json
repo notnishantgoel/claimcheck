@@ -1,0 +1,96 @@
+{
+ "bill_no": "UNS-016",
+ "patient": "Test Patient 16",
+ "admitted": "2026-11-01",
+ "discharged": "2026-11-03",
+ "diagnosis": "Fracture of left tibia",
+ "sum_insured": 200000,
+ "balance": 200000,
+ "policy_start": "2024-08-08",
+ "problem": "total_mismatch",
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 2,
+   "rate": 4500,
+   "amount": 9000,
+   "planned_review": false
+  },
+  {
+   "description": "Assistant Surgeon Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 8799,
+   "amount": 8799,
+   "planned_review": false
+  },
+  {
+   "description": "NS 500ml",
+   "category": "medicine",
+   "qty": 4,
+   "rate": 87,
+   "amount": 348,
+   "planned_review": false
+  },
+  {
+   "description": "Haemogram",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 420,
+   "amount": 840,
+   "planned_review": false
+  },
+  {
+   "description": "Gloves Exam (pair)",
+   "category": "list1",
+   "qty": 12,
+   "rate": 18,
+   "amount": 216,
+   "planned_review": false
+  },
+  {
+   "description": "Room Cleaning Charge",
+   "category": "list2",
+   "qty": 1,
+   "rate": 444,
+   "amount": 444,
+   "planned_review": false
+  },
+  {
+   "description": "O.T. Rent (Major)",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 19056,
+   "amount": 19056,
+   "planned_review": false
+  },
+  {
+   "description": "DHS Plate with Screws",
+   "category": "implant",
+   "qty": 1,
+   "rate": 14403,
+   "amount": 14403,
+   "planned_review": false
+  },
+  {
+   "description": "Pt Attender Food",
+   "category": "list1",
+   "qty": 3,
+   "rate": 310,
+   "amount": 930,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1289,
+   "amount": 1289,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 56325,
+ "expected_payable": null,
+ "layout": "grouped"
+}

@@ -1,0 +1,104 @@
+{
+ "bill_no": "STA-015",
+ "patient": "Test Patient 15",
+ "admitted": "2026-07-17",
+ "discharged": "2026-07-19",
+ "diagnosis": "Dengue fever",
+ "sum_insured": 500000,
+ "balance": 40000,
+ "policy_start": "2022-09-28",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 2,
+   "rate": 4700,
+   "amount": 9400,
+   "planned_review": false
+  },
+  {
+   "description": "ICU Charges",
+   "category": "icu",
+   "qty": 1,
+   "rate": 7500,
+   "amount": 7500,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 1,
+   "rate": 700,
+   "amount": 700,
+   "planned_review": false
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 5,
+   "rate": 160,
+   "amount": 800,
+   "planned_review": false
+  },
+  {
+   "description": "MRI Scan",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 8961,
+   "amount": 8961,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Gloves",
+   "category": "list1",
+   "qty": 11,
+   "rate": 68,
+   "amount": 748,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Charges",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 695,
+   "amount": 695,
+   "planned_review": false
+  },
+  {
+   "description": "Attendant Charges",
+   "category": "list1",
+   "qty": 2,
+   "rate": 541,
+   "amount": 1082,
+   "planned_review": false
+  },
+  {
+   "description": "Surgeon Fee",
+   "category": "professional",
+   "qty": 1,
+   "rate": 25758,
+   "amount": 25758,
+   "planned_review": false
+  },
+  {
+   "description": "Laboratory Investigations",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 4951,
+   "amount": 4951,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 3357,
+   "amount": 3357,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 63952,
+ "expected_payable": 38000.0,
+ "layout": "ruled"
+}

@@ -1,0 +1,80 @@
+{
+ "bill_no": "STA-037",
+ "patient": "Test Patient 37",
+ "admitted": "2026-09-26",
+ "discharged": "2026-09-29",
+ "diagnosis": "Acute appendicitis",
+ "sum_insured": 200000,
+ "balance": 40000,
+ "policy_start": "2023-09-07",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 3,
+   "rate": 3200,
+   "amount": 9600,
+   "planned_review": false
+  },
+  {
+   "description": "Surgeon Fee",
+   "category": "professional",
+   "qty": 1,
+   "rate": 30654,
+   "amount": 30654,
+   "planned_review": false
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 6,
+   "rate": 160,
+   "amount": 960,
+   "planned_review": false
+  },
+  {
+   "description": "Laboratory Investigations",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 3049,
+   "amount": 3049,
+   "planned_review": false
+  },
+  {
+   "description": "Thermometer",
+   "category": "list1",
+   "qty": 1,
+   "rate": 184,
+   "amount": 184,
+   "planned_review": false
+  },
+  {
+   "description": "Telephone Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 139,
+   "amount": 139,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Charges",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 546,
+   "amount": 546,
+   "planned_review": false
+  },
+  {
+   "description": "Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 629,
+   "amount": 629,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 45761,
+ "expected_payable": 38000.0,
+ "layout": "grouped"
+}

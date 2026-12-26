@@ -1,0 +1,80 @@
+{
+ "bill_no": "UNS-003",
+ "patient": "Test Patient 03",
+ "admitted": "2026-01-02",
+ "discharged": "2026-01-08",
+ "diagnosis": "Fracture of left tibia",
+ "sum_insured": 100000,
+ "balance": 100000,
+ "policy_start": "2023-08-19",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 6,
+   "rate": 3900,
+   "amount": 23400,
+   "planned_review": false
+  },
+  {
+   "description": "Dr. visit - ortho",
+   "category": "professional",
+   "qty": 2,
+   "rate": 734,
+   "amount": 1468,
+   "planned_review": false
+  },
+  {
+   "description": "Tab. Augmentin 625",
+   "category": "medicine",
+   "qty": 14,
+   "rate": 21,
+   "amount": 294,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 7096,
+   "amount": 7096,
+   "planned_review": false
+  },
+  {
+   "description": "DHS Plate with Screws",
+   "category": "implant",
+   "qty": 1,
+   "rate": 16436,
+   "amount": 16436,
+   "planned_review": false
+  },
+  {
+   "description": "Gloves Exam (pair)",
+   "category": "list1",
+   "qty": 20,
+   "rate": 18,
+   "amount": 360,
+   "planned_review": false
+  },
+  {
+   "description": "RMO Round Charges",
+   "category": "professional",
+   "qty": 3,
+   "rate": 418,
+   "amount": 1254,
+   "planned_review": false
+  },
+  {
+   "description": "Serum Creatinine",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 305,
+   "amount": 610,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 50918,
+ "expected_payable": 35940.3,
+ "layout": "ruled"
+}

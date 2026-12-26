@@ -1,0 +1,120 @@
+{
+ "bill_no": "STA-028",
+ "patient": "Test Patient 28",
+ "admitted": "2026-06-03",
+ "discharged": "2026-06-07",
+ "diagnosis": "Community acquired pneumonia",
+ "sum_insured": 300000,
+ "balance": 300000,
+ "policy_start": "2023-07-25",
+ "problem": "cosmetic",
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 4,
+   "rate": 6200,
+   "amount": 24800,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 5004,
+   "amount": 5004,
+   "planned_review": false
+  },
+  {
+   "description": "Pharmacy Charges",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 14224,
+   "amount": 14224,
+   "planned_review": false
+  },
+  {
+   "description": "MRI Scan",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 8106,
+   "amount": 8106,
+   "planned_review": false
+  },
+  {
+   "description": "Telephone Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 147,
+   "amount": 147,
+   "planned_review": false
+  },
+  {
+   "description": "Registration Charges",
+   "category": "list4",
+   "qty": 1,
+   "rate": 216,
+   "amount": 216,
+   "planned_review": false
+  },
+  {
+   "description": "Dressing Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 441,
+   "amount": 441,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Blades",
+   "category": "list3",
+   "qty": 4,
+   "rate": 138,
+   "amount": 552,
+   "planned_review": false
+  },
+  {
+   "description": "Implant - Titanium Plate",
+   "category": "implant",
+   "qty": 1,
+   "rate": 25076,
+   "amount": 25076,
+   "planned_review": false
+  },
+  {
+   "description": "Housekeeping Charges",
+   "category": "list2",
+   "qty": 1,
+   "rate": 216,
+   "amount": 216,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1684,
+   "amount": 1684,
+   "planned_review": false
+  },
+  {
+   "description": "Tab Paracetamol 650mg",
+   "category": "medicine",
+   "qty": 13,
+   "rate": 3,
+   "amount": 39,
+   "planned_review": false
+  },
+  {
+   "description": "Cosmetic Scar Revision",
+   "category": "cosmetic",
+   "qty": 1,
+   "rate": 15000,
+   "amount": 15000,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 95505,
+ "expected_payable": null,
+ "layout": "grouped"
+}

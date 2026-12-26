@@ -1,0 +1,88 @@
+{
+ "bill_no": "STA-027",
+ "patient": "Test Patient 27",
+ "admitted": "2026-01-24",
+ "discharged": "2026-01-30",
+ "diagnosis": "Acute appendicitis",
+ "sum_insured": 500000,
+ "balance": 500000,
+ "policy_start": "2023-02-23",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 6,
+   "rate": 3500,
+   "amount": 21000,
+   "planned_review": false
+  },
+  {
+   "description": "ICU Charges",
+   "category": "icu",
+   "qty": 2,
+   "rate": 11000,
+   "amount": 22000,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 3,
+   "rate": 1444,
+   "amount": 4332,
+   "planned_review": false
+  },
+  {
+   "description": "Pharmacy Charges",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 7159,
+   "amount": 7159,
+   "planned_review": false
+  },
+  {
+   "description": "MRI Scan",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 6444,
+   "amount": 6444,
+   "planned_review": false
+  },
+  {
+   "description": "Attendant Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 564,
+   "amount": 564,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Charges",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 502,
+   "amount": 502,
+   "planned_review": false
+  },
+  {
+   "description": "Laboratory Investigations",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 2903,
+   "amount": 2903,
+   "planned_review": false
+  },
+  {
+   "description": "Infusion Pump Charges",
+   "category": "list4",
+   "qty": 2,
+   "rate": 756,
+   "amount": 1512,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 66416,
+ "expected_payable": 60659.4,
+ "layout": "ruled"
+}

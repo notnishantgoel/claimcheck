@@ -1,0 +1,96 @@
+{
+ "bill_no": "STA-010",
+ "patient": "Test Patient 10",
+ "admitted": "2026-11-23",
+ "discharged": "2026-11-29",
+ "diagnosis": "Acute gastroenteritis",
+ "sum_insured": 500000,
+ "balance": 500000,
+ "policy_start": "2024-02-01",
+ "problem": "supplement",
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 6,
+   "rate": 4000,
+   "amount": 24000,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 11821,
+   "amount": 11821,
+   "planned_review": false
+  },
+  {
+   "description": "Tab Paracetamol 650mg",
+   "category": "medicine",
+   "qty": 7,
+   "rate": 4,
+   "amount": 28,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 693,
+   "amount": 1386,
+   "planned_review": false
+  },
+  {
+   "description": "Infusion Pump Charges",
+   "category": "list4",
+   "qty": 1,
+   "rate": 610,
+   "amount": 610,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Gloves",
+   "category": "list1",
+   "qty": 9,
+   "rate": 40,
+   "amount": 360,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Blades",
+   "category": "list3",
+   "qty": 1,
+   "rate": 128,
+   "amount": 128,
+   "planned_review": false
+  },
+  {
+   "description": "Implant - Titanium Plate",
+   "category": "implant",
+   "qty": 1,
+   "rate": 19990,
+   "amount": 19990,
+   "planned_review": false
+  },
+  {
+   "description": "Housekeeping Charges",
+   "category": "list2",
+   "qty": 1,
+   "rate": 553,
+   "amount": 553,
+   "planned_review": false
+  },
+  {
+   "description": "Protein Powder 400g",
+   "category": "supplement",
+   "qty": 1,
+   "rate": 850,
+   "amount": 850,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 59726,
+ "expected_payable": null,
+ "layout": "grouped"
+}

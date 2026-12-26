@@ -1,0 +1,88 @@
+{
+ "bill_no": "STA-003",
+ "patient": "Test Patient 03",
+ "admitted": "2026-04-15",
+ "discharged": "2026-04-21",
+ "diagnosis": "Community acquired pneumonia",
+ "sum_insured": 200000,
+ "balance": 40000,
+ "policy_start": "2023-10-09",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 6,
+   "rate": 2400,
+   "amount": 14400,
+   "planned_review": false
+  },
+  {
+   "description": "Surgeon Fee",
+   "category": "professional",
+   "qty": 1,
+   "rate": 20919,
+   "amount": 20919,
+   "planned_review": false
+  },
+  {
+   "description": "Tab Paracetamol 650mg",
+   "category": "medicine",
+   "qty": 19,
+   "rate": 2,
+   "amount": 38,
+   "planned_review": false
+  },
+  {
+   "description": "Laboratory Investigations",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 2646,
+   "amount": 2646,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 3,
+   "rate": 609,
+   "amount": 1827,
+   "planned_review": false
+  },
+  {
+   "description": "Implant - Titanium Plate",
+   "category": "implant",
+   "qty": 1,
+   "rate": 37308,
+   "amount": 37308,
+   "planned_review": false
+  },
+  {
+   "description": "Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 392,
+   "amount": 392,
+   "planned_review": false
+  },
+  {
+   "description": "Cotton and Gauze",
+   "category": "list3",
+   "qty": 1,
+   "rate": 107,
+   "amount": 107,
+   "planned_review": false
+  },
+  {
+   "description": "Infusion Pump Charges",
+   "category": "list4",
+   "qty": 2,
+   "rate": 718,
+   "amount": 1436,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 79073,
+ "expected_payable": 38000.0,
+ "layout": "ruled"
+}

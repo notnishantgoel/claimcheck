@@ -1,0 +1,112 @@
+{
+ "bill_no": "UNS-022",
+ "patient": "Test Patient 22",
+ "admitted": "2026-05-01",
+ "discharged": "2026-05-06",
+ "diagnosis": "Acute gastroenteritis",
+ "sum_insured": 100000,
+ "balance": 100000,
+ "policy_start": "2023-06-23",
+ "problem": "duplicate",
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 5,
+   "rate": 1400,
+   "amount": 7000,
+   "planned_review": false
+  },
+  {
+   "description": "ICU Charges",
+   "category": "icu",
+   "qty": 3,
+   "rate": 9500,
+   "amount": 28500,
+   "planned_review": false
+  },
+  {
+   "description": "Physiotherapist Session",
+   "category": "professional",
+   "qty": 3,
+   "rate": 679,
+   "amount": 2037,
+   "planned_review": false
+  },
+  {
+   "description": "Tab. Augmentin 625",
+   "category": "medicine",
+   "qty": 5,
+   "rate": 27,
+   "amount": 135,
+   "planned_review": false
+  },
+  {
+   "description": "2D Echo Doppler",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 2479,
+   "amount": 2479,
+   "planned_review": false
+  },
+  {
+   "description": "Suturing Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 2033,
+   "amount": 2033,
+   "planned_review": false
+  },
+  {
+   "description": "Gloves Exam (pair)",
+   "category": "list1",
+   "qty": 4,
+   "rate": 39,
+   "amount": 156,
+   "planned_review": false
+  },
+  {
+   "description": "Gauze swab 10x10",
+   "category": "list3",
+   "qty": 5,
+   "rate": 18,
+   "amount": 90,
+   "planned_review": false
+  },
+  {
+   "description": "Welcome / Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 404,
+   "amount": 404,
+   "planned_review": false
+  },
+  {
+   "description": "Dr. visit - ortho",
+   "category": "professional",
+   "qty": 3,
+   "rate": 1276,
+   "amount": 3828,
+   "planned_review": false
+  },
+  {
+   "description": "Drug Eluting Stent",
+   "category": "implant",
+   "qty": 1,
+   "rate": 36920,
+   "amount": 36920,
+   "planned_review": false
+  },
+  {
+   "description": "2D Echo Doppler",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 2479,
+   "amount": 2479,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 86061,
+ "expected_payable": null,
+ "layout": "grouped"
+}

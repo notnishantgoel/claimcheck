@@ -1,0 +1,112 @@
+{
+ "bill_no": "UNS-009",
+ "patient": "Test Patient 09",
+ "admitted": "2026-04-24",
+ "discharged": "2026-04-26",
+ "diagnosis": "Dengue fever",
+ "sum_insured": 300000,
+ "balance": 150000,
+ "policy_start": "2022-11-23",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 2,
+   "rate": 6300,
+   "amount": 12600,
+   "planned_review": false
+  },
+  {
+   "description": "Dr. visit - ortho",
+   "category": "professional",
+   "qty": 1,
+   "rate": 965,
+   "amount": 965,
+   "planned_review": false
+  },
+  {
+   "description": "Drugs & Disposables",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 2637,
+   "amount": 2637,
+   "planned_review": false
+  },
+  {
+   "description": "Serum Creatinine",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 351,
+   "amount": 702,
+   "planned_review": false
+  },
+  {
+   "description": "RMO Round Charges",
+   "category": "professional",
+   "qty": 2,
+   "rate": 470,
+   "amount": 940,
+   "planned_review": false
+  },
+  {
+   "description": "Regn. Fee",
+   "category": "list4",
+   "qty": 1,
+   "rate": 223,
+   "amount": 223,
+   "planned_review": false
+  },
+  {
+   "description": "Room Cleaning Charge",
+   "category": "list2",
+   "qty": 1,
+   "rate": 302,
+   "amount": 302,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 5171,
+   "amount": 5171,
+   "planned_review": false
+  },
+  {
+   "description": "DHS Plate with Screws",
+   "category": "implant",
+   "qty": 1,
+   "rate": 17877,
+   "amount": 17877,
+   "planned_review": false
+  },
+  {
+   "description": "N95 Mask",
+   "category": "list1",
+   "qty": 4,
+   "rate": 96,
+   "amount": 384,
+   "planned_review": false
+  },
+  {
+   "description": "Minor Procedure Room",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 2600,
+   "amount": 2600,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1369,
+   "amount": 1369,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 45770,
+ "expected_payable": 39432.96,
+ "layout": "ruled"
+}

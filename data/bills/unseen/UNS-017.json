@@ -1,0 +1,96 @@
+{
+ "bill_no": "UNS-017",
+ "patient": "Test Patient 17",
+ "admitted": "2026-05-27",
+ "discharged": "2026-06-01",
+ "diagnosis": "Acute gastroenteritis",
+ "sum_insured": 200000,
+ "balance": 100000,
+ "policy_start": "2023-06-14",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 5,
+   "rate": 3000,
+   "amount": 15000,
+   "planned_review": false
+  },
+  {
+   "description": "Physiotherapist Session",
+   "category": "professional",
+   "qty": 1,
+   "rate": 709,
+   "amount": 709,
+   "planned_review": false
+  },
+  {
+   "description": "NS 500ml",
+   "category": "medicine",
+   "qty": 4,
+   "rate": 48,
+   "amount": 192,
+   "planned_review": false
+  },
+  {
+   "description": "Haemogram",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 374,
+   "amount": 748,
+   "planned_review": false
+  },
+  {
+   "description": "Gauze swab 10x10",
+   "category": "list3",
+   "qty": 6,
+   "rate": 27,
+   "amount": 162,
+   "planned_review": false
+  },
+  {
+   "description": "Drug Eluting Stent",
+   "category": "implant",
+   "qty": 1,
+   "rate": 30578,
+   "amount": 30578,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 2567,
+   "amount": 2567,
+   "planned_review": false
+  },
+  {
+   "description": "N95 Mask",
+   "category": "list1",
+   "qty": 3,
+   "rate": 105,
+   "amount": 315,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 4726,
+   "amount": 4726,
+   "planned_review": false
+  },
+  {
+   "description": "Room Cleaning Charge",
+   "category": "list2",
+   "qty": 1,
+   "rate": 237,
+   "amount": 237,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 55234,
+ "expected_payable": 51634.4,
+ "layout": "plain"
+}

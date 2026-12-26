@@ -1,0 +1,96 @@
+{
+ "bill_no": "UNS-029",
+ "patient": "Test Patient 29",
+ "admitted": "2026-11-17",
+ "discharged": "2026-11-22",
+ "diagnosis": "Dengue fever",
+ "sum_insured": 100000,
+ "balance": 50000,
+ "policy_start": "2024-06-22",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 5,
+   "rate": 3000,
+   "amount": 15000,
+   "planned_review": false
+  },
+  {
+   "description": "Physiotherapist Session",
+   "category": "professional",
+   "qty": 3,
+   "rate": 821,
+   "amount": 2463,
+   "planned_review": false
+  },
+  {
+   "description": "NS 500ml",
+   "category": "medicine",
+   "qty": 3,
+   "rate": 57,
+   "amount": 171,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 7143,
+   "amount": 7143,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Care per day",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 455,
+   "amount": 455,
+   "planned_review": false
+  },
+  {
+   "description": "Urine Container",
+   "category": "list4",
+   "qty": 2,
+   "rate": 23,
+   "amount": 46,
+   "planned_review": false
+  },
+  {
+   "description": "2D Echo Doppler",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 2550,
+   "amount": 2550,
+   "planned_review": false
+  },
+  {
+   "description": "Pt Attender Food",
+   "category": "list1",
+   "qty": 3,
+   "rate": 497,
+   "amount": 1491,
+   "planned_review": false
+  },
+  {
+   "description": "Bard Parker Blade No. 15",
+   "category": "list3",
+   "qty": 1,
+   "rate": 38,
+   "amount": 38,
+   "planned_review": false
+  },
+  {
+   "description": "Welcome / Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 471,
+   "amount": 471,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 29828,
+ "expected_payable": 20483.9,
+ "layout": "plain"
+}

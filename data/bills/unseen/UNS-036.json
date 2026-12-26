@@ -1,0 +1,80 @@
+{
+ "bill_no": "UNS-036",
+ "patient": "Test Patient 36",
+ "admitted": "2026-04-06",
+ "discharged": "2026-04-10",
+ "diagnosis": "Community acquired pneumonia",
+ "sum_insured": 500000,
+ "balance": 500000,
+ "policy_start": "2022-12-04",
+ "problem": "total_mismatch",
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 4,
+   "rate": 4900,
+   "amount": 19600,
+   "planned_review": false
+  },
+  {
+   "description": "Dr. visit - ortho",
+   "category": "professional",
+   "qty": 4,
+   "rate": 754,
+   "amount": 3016,
+   "planned_review": false
+  },
+  {
+   "description": "Drugs & Disposables",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 7796,
+   "amount": 7796,
+   "planned_review": false
+  },
+  {
+   "description": "Haemogram",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 414,
+   "amount": 828,
+   "planned_review": false
+  },
+  {
+   "description": "Room Cleaning Charge",
+   "category": "list2",
+   "qty": 1,
+   "rate": 457,
+   "amount": 457,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 7822,
+   "amount": 7822,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 2911,
+   "amount": 2911,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Care per day",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 779,
+   "amount": 779,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 44209,
+ "expected_payable": null,
+ "layout": "ruled"
+}

@@ -1,0 +1,112 @@
+{
+ "bill_no": "STA-002",
+ "patient": "Test Patient 02",
+ "admitted": "2026-08-01",
+ "discharged": "2026-08-05",
+ "diagnosis": "Community acquired pneumonia",
+ "sum_insured": 100000,
+ "balance": 100000,
+ "policy_start": "2023-09-06",
+ "problem": "duplicate",
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 4,
+   "rate": 1400,
+   "amount": 5600,
+   "planned_review": false
+  },
+  {
+   "description": "Surgeon Fee",
+   "category": "professional",
+   "qty": 1,
+   "rate": 35764,
+   "amount": 35764,
+   "planned_review": false
+  },
+  {
+   "description": "Tab Paracetamol 650mg",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 3,
+   "amount": 3,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 640,
+   "amount": 640,
+   "planned_review": false
+  },
+  {
+   "description": "Implant - Titanium Plate",
+   "category": "implant",
+   "qty": 1,
+   "rate": 39511,
+   "amount": 39511,
+   "planned_review": false
+  },
+  {
+   "description": "Operation Theatre Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 17039,
+   "amount": 17039,
+   "planned_review": false
+  },
+  {
+   "description": "Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 640,
+   "amount": 640,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Charges",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 420,
+   "amount": 420,
+   "planned_review": false
+  },
+  {
+   "description": "Cotton and Gauze",
+   "category": "list3",
+   "qty": 1,
+   "rate": 461,
+   "amount": 461,
+   "planned_review": false
+  },
+  {
+   "description": "Pharmacy Charges",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 3981,
+   "amount": 3981,
+   "planned_review": false
+  },
+  {
+   "description": "ECG",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 295,
+   "amount": 590,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 640,
+   "amount": 640,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 105289,
+ "expected_payable": null,
+ "layout": "plain"
+}

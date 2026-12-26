@@ -1,0 +1,96 @@
+{
+ "bill_no": "UNS-040",
+ "patient": "Test Patient 40",
+ "admitted": "2026-06-16",
+ "discharged": "2026-06-19",
+ "diagnosis": "Dengue fever",
+ "sum_insured": 300000,
+ "balance": 300000,
+ "policy_start": "2022-06-28",
+ "problem": "scanned",
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 3,
+   "rate": 4700,
+   "amount": 14100,
+   "planned_review": false
+  },
+  {
+   "description": "Physiotherapist Session",
+   "category": "professional",
+   "qty": 3,
+   "rate": 533,
+   "amount": 1599,
+   "planned_review": false
+  },
+  {
+   "description": "Drugs & Disposables",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 8087,
+   "amount": 8087,
+   "planned_review": false
+  },
+  {
+   "description": "2D Echo Doppler",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 1814,
+   "amount": 1814,
+   "planned_review": false
+  },
+  {
+   "description": "N95 Mask",
+   "category": "list1",
+   "qty": 1,
+   "rate": 114,
+   "amount": 114,
+   "planned_review": false
+  },
+  {
+   "description": "Bard Parker Blade No. 15",
+   "category": "list3",
+   "qty": 1,
+   "rate": 44,
+   "amount": 44,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 2601,
+   "amount": 2601,
+   "planned_review": false
+  },
+  {
+   "description": "Welcome / Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 324,
+   "amount": 324,
+   "planned_review": false
+  },
+  {
+   "description": "DHS Plate with Screws",
+   "category": "implant",
+   "qty": 1,
+   "rate": 26214,
+   "amount": 26214,
+   "planned_review": false
+  },
+  {
+   "description": "Serum Creatinine",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 302,
+   "amount": 302,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 55199,
+ "expected_payable": null,
+ "layout": "ruled"
+}

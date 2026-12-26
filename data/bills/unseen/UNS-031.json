@@ -1,0 +1,112 @@
+{
+ "bill_no": "UNS-031",
+ "patient": "Test Patient 31",
+ "admitted": "2026-09-26",
+ "discharged": "2026-10-02",
+ "diagnosis": "Fracture of left tibia",
+ "sum_insured": 300000,
+ "balance": 300000,
+ "policy_start": "2023-02-09",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 6,
+   "rate": 2800,
+   "amount": 16800,
+   "planned_review": false
+  },
+  {
+   "description": "ICU Charges",
+   "category": "icu",
+   "qty": 1,
+   "rate": 6500,
+   "amount": 6500,
+   "planned_review": false
+  },
+  {
+   "description": "Dr. visit - ortho",
+   "category": "professional",
+   "qty": 2,
+   "rate": 788,
+   "amount": 1576,
+   "planned_review": false
+  },
+  {
+   "description": "Tab. Augmentin 625",
+   "category": "medicine",
+   "qty": 13,
+   "rate": 27,
+   "amount": 351,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 7613,
+   "amount": 7613,
+   "planned_review": false
+  },
+  {
+   "description": "Pt Attender Food",
+   "category": "list1",
+   "qty": 2,
+   "rate": 239,
+   "amount": 478,
+   "planned_review": false
+  },
+  {
+   "description": "Gauze swab 10x10",
+   "category": "list3",
+   "qty": 8,
+   "rate": 14,
+   "amount": 112,
+   "planned_review": false
+  },
+  {
+   "description": "Inj. Pantop 40",
+   "category": "medicine",
+   "qty": 7,
+   "rate": 99,
+   "amount": 693,
+   "planned_review": false
+  },
+  {
+   "description": "DHS Plate with Screws",
+   "category": "implant",
+   "qty": 1,
+   "rate": 20568,
+   "amount": 20568,
+   "planned_review": false
+  },
+  {
+   "description": "Assistant Surgeon Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 5681,
+   "amount": 5681,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Care per day",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 795,
+   "amount": 795,
+   "planned_review": false
+  },
+  {
+   "description": "O.T. Rent (Major)",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 11442,
+   "amount": 11442,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 72609,
+ "expected_payable": 68524.45,
+ "layout": "grouped"
+}

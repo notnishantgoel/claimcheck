@@ -1,0 +1,88 @@
+{
+ "bill_no": "STA-011",
+ "patient": "Test Patient 11",
+ "admitted": "2026-02-18",
+ "discharged": "2026-02-21",
+ "diagnosis": "Fracture of left tibia",
+ "sum_insured": 500000,
+ "balance": 500000,
+ "policy_start": "2022-08-14",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 3,
+   "rate": 8000,
+   "amount": 24000,
+   "planned_review": false
+  },
+  {
+   "description": "Surgeon Fee",
+   "category": "professional",
+   "qty": 1,
+   "rate": 21747,
+   "amount": 21747,
+   "planned_review": false
+  },
+  {
+   "description": "Tab Paracetamol 650mg",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 4,
+   "amount": 4,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 418,
+   "amount": 418,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 2130,
+   "amount": 2130,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Charges",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 629,
+   "amount": 629,
+   "planned_review": false
+  },
+  {
+   "description": "Telephone Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 258,
+   "amount": 258,
+   "planned_review": false
+  },
+  {
+   "description": "Thermometer",
+   "category": "list1",
+   "qty": 1,
+   "rate": 213,
+   "amount": 213,
+   "planned_review": false
+  },
+  {
+   "description": "Registration Charges",
+   "category": "list4",
+   "qty": 1,
+   "rate": 567,
+   "amount": 567,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 49966,
+ "expected_payable": 29799.84,
+ "layout": "plain"
+}

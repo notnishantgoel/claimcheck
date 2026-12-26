@@ -1,0 +1,104 @@
+{
+ "bill_no": "STA-029",
+ "patient": "Test Patient 29",
+ "admitted": "2026-09-05",
+ "discharged": "2026-09-09",
+ "diagnosis": "Dengue fever",
+ "sum_insured": 300000,
+ "balance": 300000,
+ "policy_start": "2022-08-10",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 4,
+   "rate": 7600,
+   "amount": 30400,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 10158,
+   "amount": 10158,
+   "planned_review": false
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 8,
+   "rate": 208,
+   "amount": 1664,
+   "planned_review": false
+  },
+  {
+   "description": "ECG",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 280,
+   "amount": 560,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Gloves",
+   "category": "list1",
+   "qty": 9,
+   "rate": 61,
+   "amount": 549,
+   "planned_review": false
+  },
+  {
+   "description": "Housekeeping Charges",
+   "category": "list2",
+   "qty": 1,
+   "rate": 212,
+   "amount": 212,
+   "planned_review": false
+  },
+  {
+   "description": "Dressing Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 603,
+   "amount": 603,
+   "planned_review": false
+  },
+  {
+   "description": "Infusion Pump Charges",
+   "category": "list4",
+   "qty": 2,
+   "rate": 705,
+   "amount": 1410,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1485,
+   "amount": 1485,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 832,
+   "amount": 832,
+   "planned_review": false
+  },
+  {
+   "description": "Implant - Titanium Plate",
+   "category": "implant",
+   "qty": 1,
+   "rate": 44940,
+   "amount": 44940,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 92813,
+ "expected_payable": 73613.82,
+ "layout": "plain"
+}

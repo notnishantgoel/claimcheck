@@ -1,0 +1,88 @@
+{
+ "bill_no": "STA-039",
+ "patient": "Test Patient 39",
+ "admitted": "2026-10-01",
+ "discharged": "2026-10-06",
+ "diagnosis": "Acute appendicitis",
+ "sum_insured": 300000,
+ "balance": 150000,
+ "policy_start": "2022-09-10",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 5,
+   "rate": 2700,
+   "amount": 13500,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 4,
+   "rate": 661,
+   "amount": 2644,
+   "planned_review": false
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 7,
+   "rate": 174,
+   "amount": 1218,
+   "planned_review": false
+  },
+  {
+   "description": "MRI Scan",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 7880,
+   "amount": 7880,
+   "planned_review": false
+  },
+  {
+   "description": "Cotton and Gauze",
+   "category": "list3",
+   "qty": 1,
+   "rate": 306,
+   "amount": 306,
+   "planned_review": false
+  },
+  {
+   "description": "Implant - Titanium Plate",
+   "category": "implant",
+   "qty": 1,
+   "rate": 22926,
+   "amount": 22926,
+   "planned_review": false
+  },
+  {
+   "description": "Dressing Charges",
+   "category": "procedure",
+   "qty": 3,
+   "rate": 545,
+   "amount": 1635,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Charges",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 732,
+   "amount": 732,
+   "planned_review": false
+  },
+  {
+   "description": "Surgeon Fee",
+   "category": "professional",
+   "qty": 1,
+   "rate": 27091,
+   "amount": 27091,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 77932,
+ "expected_payable": 74035.4,
+ "layout": "ruled"
+}

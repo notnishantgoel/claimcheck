@@ -1,0 +1,104 @@
+{
+ "bill_no": "UNS-028",
+ "patient": "Test Patient 28",
+ "admitted": "2026-02-28",
+ "discharged": "2026-03-05",
+ "diagnosis": "Community acquired pneumonia",
+ "sum_insured": 100000,
+ "balance": 100000,
+ "policy_start": "2022-06-23",
+ "problem": "cosmetic",
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 5,
+   "rate": 1400,
+   "amount": 7000,
+   "planned_review": false
+  },
+  {
+   "description": "ICU Charges",
+   "category": "icu",
+   "qty": 3,
+   "rate": 11000,
+   "amount": 33000,
+   "planned_review": false
+  },
+  {
+   "description": "Assistant Surgeon Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 4470,
+   "amount": 4470,
+   "planned_review": false
+  },
+  {
+   "description": "Tab. Augmentin 625",
+   "category": "medicine",
+   "qty": 9,
+   "rate": 21,
+   "amount": 189,
+   "planned_review": false
+  },
+  {
+   "description": "Haemogram",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 316,
+   "amount": 632,
+   "planned_review": false
+  },
+  {
+   "description": "Welcome / Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 742,
+   "amount": 742,
+   "planned_review": false
+  },
+  {
+   "description": "Gauze swab 10x10",
+   "category": "list3",
+   "qty": 6,
+   "rate": 25,
+   "amount": 150,
+   "planned_review": false
+  },
+  {
+   "description": "2D Echo Doppler",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 2434,
+   "amount": 2434,
+   "planned_review": false
+  },
+  {
+   "description": "Gloves Exam (pair)",
+   "category": "list1",
+   "qty": 4,
+   "rate": 32,
+   "amount": 128,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1602,
+   "amount": 1602,
+   "planned_review": false
+  },
+  {
+   "description": "Cosmetic Scar Revision",
+   "category": "cosmetic",
+   "qty": 1,
+   "rate": 15000,
+   "amount": 15000,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 65347,
+ "expected_payable": null,
+ "layout": "grouped"
+}

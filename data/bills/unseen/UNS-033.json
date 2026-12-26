@@ -1,0 +1,96 @@
+{
+ "bill_no": "UNS-033",
+ "patient": "Test Patient 33",
+ "admitted": "2026-04-09",
+ "discharged": "2026-04-12",
+ "diagnosis": "Dengue fever",
+ "sum_insured": 300000,
+ "balance": 300000,
+ "policy_start": "2023-03-25",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 3,
+   "rate": 4700,
+   "amount": 14100,
+   "planned_review": false
+  },
+  {
+   "description": "RMO Round Charges",
+   "category": "professional",
+   "qty": 4,
+   "rate": 356,
+   "amount": 1424,
+   "planned_review": false
+  },
+  {
+   "description": "NS 500ml",
+   "category": "medicine",
+   "qty": 3,
+   "rate": 85,
+   "amount": 255,
+   "planned_review": false
+  },
+  {
+   "description": "Serum Creatinine",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 377,
+   "amount": 377,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Care per day",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 665,
+   "amount": 665,
+   "planned_review": false
+  },
+  {
+   "description": "Assistant Surgeon Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 4682,
+   "amount": 4682,
+   "planned_review": false
+  },
+  {
+   "description": "Gauze swab 10x10",
+   "category": "list3",
+   "qty": 4,
+   "rate": 13,
+   "amount": 52,
+   "planned_review": false
+  },
+  {
+   "description": "O.T. Rent (Major)",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 10577,
+   "amount": 10577,
+   "planned_review": false
+  },
+  {
+   "description": "Welcome / Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 305,
+   "amount": 305,
+   "planned_review": false
+  },
+  {
+   "description": "Drug Eluting Stent",
+   "category": "implant",
+   "qty": 1,
+   "rate": 28340,
+   "amount": 28340,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 60777,
+ "expected_payable": 57671.65,
+ "layout": "ruled"
+}

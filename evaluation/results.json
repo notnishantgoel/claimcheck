@@ -1,0 +1,74 @@
+{
+ "standard wording": {
+  "numbers": {
+   "bills": 40,
+   "lines": 371,
+   "read": 371,
+   "auto": 355,
+   "clean": 20,
+   "finished_alone": 20,
+   "payable_right": 20,
+   "sent_to_person": 16,
+   "sent_needlessly": 0,
+   "planned": 20,
+   "caught": 20,
+   "auto_wrong": 0,
+   "median_ms": 22
+  },
+  "mistakes": [],
+  "misread": []
+ },
+ "unseen wording, bills 1-20": {
+  "numbers": {
+   "bills": 20,
+   "lines": 193,
+   "read": 193,
+   "auto": 97,
+   "sent_to_person": 96,
+   "sent_needlessly": 87,
+   "clean": 10,
+   "planned": 10,
+   "caught": 10,
+   "auto_wrong": 0,
+   "median_ms": 24
+  },
+  "mistakes": [],
+  "misread": []
+ },
+ "unseen wording, bills 21-40, nothing learned": {
+  "numbers": {
+   "bills": 20,
+   "lines": 190,
+   "read": 190,
+   "auto": 106,
+   "sent_to_person": 84,
+   "sent_needlessly": 77,
+   "clean": 10,
+   "planned": 10,
+   "caught": 10,
+   "auto_wrong": 0,
+   "median_ms": 22
+  },
+  "mistakes": [],
+  "misread": []
+ },
+ "unseen wording, bills 21-40, after a reviewer handled bills 1-20": {
+  "numbers": {
+   "bills": 20,
+   "lines": 190,
+   "read": 190,
+   "auto": 183,
+   "clean": 10,
+   "finished_alone": 10,
+   "payable_right": 10,
+   "sent_to_person": 7,
+   "sent_needlessly": 0,
+   "planned": 10,
+   "caught": 10,
+   "auto_wrong": 0,
+   "median_ms": 22
+  },
+  "mistakes": [],
+  "misread": []
+ }
+}

@@ -1,0 +1,112 @@
+{
+ "bill_no": "UNS-005",
+ "patient": "Test Patient 05",
+ "admitted": "2026-04-23",
+ "discharged": "2026-04-25",
+ "diagnosis": "Fracture of left tibia",
+ "sum_insured": 200000,
+ "balance": 100000,
+ "policy_start": "2023-02-09",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 2,
+   "rate": 2300,
+   "amount": 4600,
+   "planned_review": false
+  },
+  {
+   "description": "ICU Charges",
+   "category": "icu",
+   "qty": 1,
+   "rate": 7500,
+   "amount": 7500,
+   "planned_review": false
+  },
+  {
+   "description": "Physiotherapist Session",
+   "category": "professional",
+   "qty": 2,
+   "rate": 607,
+   "amount": 1214,
+   "planned_review": false
+  },
+  {
+   "description": "Inj. Pantop 40",
+   "category": "medicine",
+   "qty": 3,
+   "rate": 59,
+   "amount": 177,
+   "planned_review": false
+  },
+  {
+   "description": "2D Echo Doppler",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 1711,
+   "amount": 1711,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 5025,
+   "amount": 5025,
+   "planned_review": false
+  },
+  {
+   "description": "Gauze swab 10x10",
+   "category": "list3",
+   "qty": 5,
+   "rate": 21,
+   "amount": 105,
+   "planned_review": false
+  },
+  {
+   "description": "Drug Eluting Stent",
+   "category": "implant",
+   "qty": 1,
+   "rate": 32695,
+   "amount": 32695,
+   "planned_review": false
+  },
+  {
+   "description": "Welcome / Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 713,
+   "amount": 713,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1452,
+   "amount": 1452,
+   "planned_review": false
+  },
+  {
+   "description": "Drugs & Disposables",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 3514,
+   "amount": 3514,
+   "planned_review": false
+  },
+  {
+   "description": "Urine Container",
+   "category": "list4",
+   "qty": 1,
+   "rate": 53,
+   "amount": 53,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 58759,
+ "expected_payable": 55821.05,
+ "layout": "plain"
+}

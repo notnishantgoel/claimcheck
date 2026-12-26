@@ -1,0 +1,112 @@
+{
+ "bill_no": "UNS-006",
+ "patient": "Test Patient 06",
+ "admitted": "2026-09-01",
+ "discharged": "2026-09-04",
+ "diagnosis": "Community acquired pneumonia",
+ "sum_insured": 500000,
+ "balance": 500000,
+ "policy_start": "2023-11-19",
+ "problem": "mystery_item",
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 3,
+   "rate": 6800,
+   "amount": 20400,
+   "planned_review": false
+  },
+  {
+   "description": "Physiotherapist Session",
+   "category": "professional",
+   "qty": 3,
+   "rate": 682,
+   "amount": 2046,
+   "planned_review": false
+  },
+  {
+   "description": "Drugs & Disposables",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 6850,
+   "amount": 6850,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 6563,
+   "amount": 6563,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Care per day",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 667,
+   "amount": 667,
+   "planned_review": false
+  },
+  {
+   "description": "Pt Attender Food",
+   "category": "list1",
+   "qty": 1,
+   "rate": 326,
+   "amount": 326,
+   "planned_review": false
+  },
+  {
+   "description": "Gauze swab 10x10",
+   "category": "list3",
+   "qty": 8,
+   "rate": 30,
+   "amount": 240,
+   "planned_review": false
+  },
+  {
+   "description": "RMO Round Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 354,
+   "amount": 354,
+   "planned_review": false
+  },
+  {
+   "description": "Haemogram",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 252,
+   "amount": 252,
+   "planned_review": false
+  },
+  {
+   "description": "Urine Container",
+   "category": "list4",
+   "qty": 2,
+   "rate": 45,
+   "amount": 90,
+   "planned_review": false
+  },
+  {
+   "description": "Suturing Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 940,
+   "amount": 940,
+   "planned_review": false
+  },
+  {
+   "description": "Misc. Charges",
+   "category": "unknown",
+   "qty": 1,
+   "rate": 2500,
+   "amount": 2500,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 41228,
+ "expected_payable": null,
+ "layout": "ruled"
+}

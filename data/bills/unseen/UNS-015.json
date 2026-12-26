@@ -1,0 +1,96 @@
+{
+ "bill_no": "UNS-015",
+ "patient": "Test Patient 15",
+ "admitted": "2026-03-20",
+ "discharged": "2026-03-22",
+ "diagnosis": "Fracture of left tibia",
+ "sum_insured": 500000,
+ "balance": 40000,
+ "policy_start": "2022-07-31",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 2,
+   "rate": 7400,
+   "amount": 14800,
+   "planned_review": false
+  },
+  {
+   "description": "RMO Round Charges",
+   "category": "professional",
+   "qty": 3,
+   "rate": 599,
+   "amount": 1797,
+   "planned_review": false
+  },
+  {
+   "description": "NS 500ml",
+   "category": "medicine",
+   "qty": 6,
+   "rate": 67,
+   "amount": 402,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 7046,
+   "amount": 7046,
+   "planned_review": false
+  },
+  {
+   "description": "DHS Plate with Screws",
+   "category": "implant",
+   "qty": 1,
+   "rate": 18533,
+   "amount": 18533,
+   "planned_review": false
+  },
+  {
+   "description": "N95 Mask",
+   "category": "list1",
+   "qty": 3,
+   "rate": 85,
+   "amount": 255,
+   "planned_review": false
+  },
+  {
+   "description": "O.T. Rent (Major)",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 15604,
+   "amount": 15604,
+   "planned_review": false
+  },
+  {
+   "description": "Gauze swab 10x10",
+   "category": "list3",
+   "qty": 1,
+   "rate": 25,
+   "amount": 25,
+   "planned_review": false
+  },
+  {
+   "description": "Welcome / Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 793,
+   "amount": 793,
+   "planned_review": false
+  },
+  {
+   "description": "Adult Diapers",
+   "category": "list1",
+   "qty": 1,
+   "rate": 61,
+   "amount": 61,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 59316,
+ "expected_payable": 38000.0,
+ "layout": "ruled"
+}

@@ -1,0 +1,104 @@
+{
+ "bill_no": "UNS-023",
+ "patient": "Test Patient 23",
+ "admitted": "2026-09-24",
+ "discharged": "2026-09-27",
+ "diagnosis": "Dengue fever",
+ "sum_insured": 200000,
+ "balance": 200000,
+ "policy_start": "2023-07-12",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 3,
+   "rate": 5600,
+   "amount": 16800,
+   "planned_review": false
+  },
+  {
+   "description": "Physiotherapist Session",
+   "category": "professional",
+   "qty": 2,
+   "rate": 878,
+   "amount": 1756,
+   "planned_review": false
+  },
+  {
+   "description": "Tab. Augmentin 625",
+   "category": "medicine",
+   "qty": 4,
+   "rate": 24,
+   "amount": 96,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 7258,
+   "amount": 7258,
+   "planned_review": false
+  },
+  {
+   "description": "Serum Creatinine",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 243,
+   "amount": 243,
+   "planned_review": false
+  },
+  {
+   "description": "O.T. Rent (Major)",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 18207,
+   "amount": 18207,
+   "planned_review": false
+  },
+  {
+   "description": "Regn. Fee",
+   "category": "list4",
+   "qty": 1,
+   "rate": 333,
+   "amount": 333,
+   "planned_review": false
+  },
+  {
+   "description": "Assistant Surgeon Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 7347,
+   "amount": 7347,
+   "planned_review": false
+  },
+  {
+   "description": "Gauze swab 10x10",
+   "category": "list3",
+   "qty": 1,
+   "rate": 22,
+   "amount": 22,
+   "planned_review": false
+  },
+  {
+   "description": "DHS Plate with Screws",
+   "category": "implant",
+   "qty": 1,
+   "rate": 26017,
+   "amount": 26017,
+   "planned_review": false
+  },
+  {
+   "description": "NS 500ml",
+   "category": "medicine",
+   "qty": 9,
+   "rate": 56,
+   "amount": 504,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 78583,
+ "expected_payable": 62584.78,
+ "layout": "plain"
+}

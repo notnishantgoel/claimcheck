@@ -1,0 +1,88 @@
+{
+ "bill_no": "STA-021",
+ "patient": "Test Patient 21",
+ "admitted": "2026-11-27",
+ "discharged": "2026-11-29",
+ "diagnosis": "Fracture of left tibia",
+ "sum_insured": 500000,
+ "balance": 500000,
+ "policy_start": "2023-10-12",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 2,
+   "rate": 8900,
+   "amount": 17800,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 4798,
+   "amount": 4798,
+   "planned_review": false
+  },
+  {
+   "description": "Tab Paracetamol 650mg",
+   "category": "medicine",
+   "qty": 14,
+   "rate": 3,
+   "amount": 42,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 791,
+   "amount": 1582,
+   "planned_review": false
+  },
+  {
+   "description": "Infusion Pump Charges",
+   "category": "list4",
+   "qty": 2,
+   "rate": 601,
+   "amount": 1202,
+   "planned_review": false
+  },
+  {
+   "description": "Dressing Charges",
+   "category": "procedure",
+   "qty": 2,
+   "rate": 640,
+   "amount": 1280,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 3199,
+   "amount": 3199,
+   "planned_review": false
+  },
+  {
+   "description": "Cotton and Gauze",
+   "category": "list3",
+   "qty": 1,
+   "rate": 310,
+   "amount": 310,
+   "planned_review": false
+  },
+  {
+   "description": "Housekeeping Charges",
+   "category": "list2",
+   "qty": 1,
+   "rate": 393,
+   "amount": 393,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 30606,
+ "expected_payable": 16993.64,
+ "layout": "ruled"
+}

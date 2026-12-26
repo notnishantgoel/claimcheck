@@ -1,0 +1,80 @@
+{
+ "bill_no": "UNS-027",
+ "patient": "Test Patient 27",
+ "admitted": "2026-08-14",
+ "discharged": "2026-08-16",
+ "diagnosis": "Acute appendicitis",
+ "sum_insured": 100000,
+ "balance": 40000,
+ "policy_start": "2023-11-14",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 2,
+   "rate": 3500,
+   "amount": 7000,
+   "planned_review": false
+  },
+  {
+   "description": "Dr. visit - ortho",
+   "category": "professional",
+   "qty": 4,
+   "rate": 1046,
+   "amount": 4184,
+   "planned_review": false
+  },
+  {
+   "description": "NS 500ml",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 89,
+   "amount": 89,
+   "planned_review": false
+  },
+  {
+   "description": "2D Echo Doppler",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 1533,
+   "amount": 1533,
+   "planned_review": false
+  },
+  {
+   "description": "Regn. Fee",
+   "category": "list4",
+   "qty": 1,
+   "rate": 416,
+   "amount": 416,
+   "planned_review": false
+  },
+  {
+   "description": "Suturing Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 1723,
+   "amount": 1723,
+   "planned_review": false
+  },
+  {
+   "description": "Welcome / Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 572,
+   "amount": 572,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 3177,
+   "amount": 3177,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 18694,
+ "expected_payable": 10673.39,
+ "layout": "ruled"
+}

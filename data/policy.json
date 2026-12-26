@@ -1,0 +1,29 @@
+{
+  "name": "Arogya Sanjeevani (ICICI Lombard wording, UIN ICIHLIP25041V022425)",
+  "source": "https://www.icicilombard.com/docs/default-source/default-document-library/arogya-sanjeevani8c0007ff45fd68ff8a0df0055fa7613a.pdf",
+  "room": {"percent_of_sum_insured": 2, "max_per_day": 5000},
+  "icu": {"percent_of_sum_insured": 5, "max_per_day": 10000},
+  "ambulance_max": 2000,
+  "cataract": {"percent_of_sum_insured": 25, "max": 40000},
+  "copay_percent": 5,
+  "initial_wait_days": 30,
+  "specified_wait_months": 24,
+  "specified_conditions": ["cataract", "hernia", "tonsillectomy", "hysterectomy", "piles", "gall bladder", "gallbladder", "cholecystectomy", "varicose", "joint replacement", "knee replacement", "calculus", "calculi"],
+  "clauses": {
+    "room": "4.1(i), p.9",
+    "icu": "4.1(ii), p.9",
+    "hospital_expenses": "4.1, p.9-10",
+    "proportionate": "4.1 Note 2, p.10, limited by IRDAI circular 151/06/2020",
+    "ambulance": "4.1.1(v), p.10",
+    "cataract": "4.3, p.10",
+    "list1": "4.7 and Annexure A List I, p.31-32",
+    "list2": "4.7 and Annexure A List II, p.32-33",
+    "list3": "4.7 and Annexure A List III, p.33-34",
+    "list4": "4.7 and Annexure A List IV, p.34-35",
+    "initial_wait": "6.2, p.12",
+    "specified_wait": "6.3, p.13",
+    "cosmetic": "7.5, p.15",
+    "supplement": "7.11, p.16",
+    "copay": "9.2, p.20"
+  }
+}

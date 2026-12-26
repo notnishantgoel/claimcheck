@@ -1,0 +1,88 @@
+{
+ "bill_no": "STA-035",
+ "patient": "Test Patient 35",
+ "admitted": "2026-05-25",
+ "discharged": "2026-05-31",
+ "diagnosis": "Acute appendicitis",
+ "sum_insured": 500000,
+ "balance": 40000,
+ "policy_start": "2023-06-30",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 6,
+   "rate": 8700,
+   "amount": 52200,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 4,
+   "rate": 1078,
+   "amount": 4312,
+   "planned_review": false
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 4,
+   "rate": 100,
+   "amount": 400,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 786,
+   "amount": 1572,
+   "planned_review": false
+  },
+  {
+   "description": "Attendant Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 681,
+   "amount": 681,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Blades",
+   "category": "list3",
+   "qty": 1,
+   "rate": 60,
+   "amount": 60,
+   "planned_review": false
+  },
+  {
+   "description": "Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 838,
+   "amount": 838,
+   "planned_review": false
+  },
+  {
+   "description": "Registration Charges",
+   "category": "list4",
+   "qty": 1,
+   "rate": 401,
+   "amount": 401,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 7865,
+   "amount": 7865,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 68329,
+ "expected_payable": 37273.46,
+ "layout": "plain"
+}

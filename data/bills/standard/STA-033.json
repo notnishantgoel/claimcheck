@@ -1,0 +1,80 @@
+{
+ "bill_no": "STA-033",
+ "patient": "Test Patient 33",
+ "admitted": "2026-05-25",
+ "discharged": "2026-05-28",
+ "diagnosis": "Acute gastroenteritis",
+ "sum_insured": 200000,
+ "balance": 200000,
+ "policy_start": "2023-09-08",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 3,
+   "rate": 6200,
+   "amount": 18600,
+   "planned_review": false
+  },
+  {
+   "description": "Surgeon Fee",
+   "category": "professional",
+   "qty": 1,
+   "rate": 9973,
+   "amount": 9973,
+   "planned_review": false
+  },
+  {
+   "description": "Pharmacy Charges",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 12109,
+   "amount": 12109,
+   "planned_review": false
+  },
+  {
+   "description": "MRI Scan",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 7696,
+   "amount": 7696,
+   "planned_review": false
+  },
+  {
+   "description": "Housekeeping Charges",
+   "category": "list2",
+   "qty": 1,
+   "rate": 464,
+   "amount": 464,
+   "planned_review": false
+  },
+  {
+   "description": "Telephone Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 252,
+   "amount": 252,
+   "planned_review": false
+  },
+  {
+   "description": "Registration Charges",
+   "category": "list4",
+   "qty": 1,
+   "rate": 511,
+   "amount": 511,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Charges",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 751,
+   "amount": 751,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 50356,
+ "expected_payable": 36640.43,
+ "layout": "ruled"
+}

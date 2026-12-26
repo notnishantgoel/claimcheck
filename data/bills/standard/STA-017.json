@@ -1,0 +1,112 @@
+{
+ "bill_no": "STA-017",
+ "patient": "Test Patient 17",
+ "admitted": "2026-01-17",
+ "discharged": "2026-01-20",
+ "diagnosis": "Acute appendicitis",
+ "sum_insured": 100000,
+ "balance": 100000,
+ "policy_start": "2022-03-01",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 3,
+   "rate": 1700,
+   "amount": 5100,
+   "planned_review": false
+  },
+  {
+   "description": "ICU Charges",
+   "category": "icu",
+   "qty": 3,
+   "rate": 10500,
+   "amount": 31500,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 2,
+   "rate": 1283,
+   "amount": 2566,
+   "planned_review": false
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 8,
+   "rate": 243,
+   "amount": 1944,
+   "planned_review": false
+  },
+  {
+   "description": "MRI Scan",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 6491,
+   "amount": 6491,
+   "planned_review": false
+  },
+  {
+   "description": "Operation Theatre Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 10222,
+   "amount": 10222,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 458,
+   "amount": 916,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 10425,
+   "amount": 10425,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 2312,
+   "amount": 2312,
+   "planned_review": false
+  },
+  {
+   "description": "Tab Paracetamol 650mg",
+   "category": "medicine",
+   "qty": 19,
+   "rate": 6,
+   "amount": 114,
+   "planned_review": false
+  },
+  {
+   "description": "Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 545,
+   "amount": 545,
+   "planned_review": false
+  },
+  {
+   "description": "Attendant Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 557,
+   "amount": 557,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 72692,
+ "expected_payable": 52556.85,
+ "layout": "plain"
+}

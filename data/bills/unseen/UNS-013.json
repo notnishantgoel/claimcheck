@@ -1,0 +1,80 @@
+{
+ "bill_no": "UNS-013",
+ "patient": "Test Patient 13",
+ "admitted": "2026-06-25",
+ "discharged": "2026-06-28",
+ "diagnosis": "Acute gastroenteritis",
+ "sum_insured": 300000,
+ "balance": 150000,
+ "policy_start": "2023-11-10",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 3,
+   "rate": 3100,
+   "amount": 9300,
+   "planned_review": false
+  },
+  {
+   "description": "Dr. visit - ortho",
+   "category": "professional",
+   "qty": 1,
+   "rate": 1277,
+   "amount": 1277,
+   "planned_review": false
+  },
+  {
+   "description": "NS 500ml",
+   "category": "medicine",
+   "qty": 5,
+   "rate": 76,
+   "amount": 380,
+   "planned_review": false
+  },
+  {
+   "description": "2D Echo Doppler",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 2299,
+   "amount": 2299,
+   "planned_review": false
+  },
+  {
+   "description": "N95 Mask",
+   "category": "list1",
+   "qty": 1,
+   "rate": 94,
+   "amount": 94,
+   "planned_review": false
+  },
+  {
+   "description": "RMO Round Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 317,
+   "amount": 317,
+   "planned_review": false
+  },
+  {
+   "description": "Haemogram",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 450,
+   "amount": 900,
+   "planned_review": false
+  },
+  {
+   "description": "Drug Eluting Stent",
+   "category": "implant",
+   "qty": 1,
+   "rate": 28527,
+   "amount": 28527,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 43094,
+ "expected_payable": 40850.0,
+ "layout": "grouped"
+}

@@ -1,0 +1,96 @@
+{
+ "bill_no": "UNS-035",
+ "patient": "Test Patient 35",
+ "admitted": "2026-02-19",
+ "discharged": "2026-02-22",
+ "diagnosis": "Acute appendicitis",
+ "sum_insured": 200000,
+ "balance": 200000,
+ "policy_start": "2023-07-16",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 3,
+   "rate": 3500,
+   "amount": 10500,
+   "planned_review": false
+  },
+  {
+   "description": "Dr. visit - ortho",
+   "category": "professional",
+   "qty": 2,
+   "rate": 987,
+   "amount": 1974,
+   "planned_review": false
+  },
+  {
+   "description": "NS 500ml",
+   "category": "medicine",
+   "qty": 8,
+   "rate": 87,
+   "amount": 696,
+   "planned_review": false
+  },
+  {
+   "description": "Haemogram",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 466,
+   "amount": 466,
+   "planned_review": false
+  },
+  {
+   "description": "RMO Round Charges",
+   "category": "professional",
+   "qty": 4,
+   "rate": 494,
+   "amount": 1976,
+   "planned_review": false
+  },
+  {
+   "description": "Welcome / Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 788,
+   "amount": 788,
+   "planned_review": false
+  },
+  {
+   "description": "Gauze swab 10x10",
+   "category": "list3",
+   "qty": 8,
+   "rate": 18,
+   "amount": 144,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Care per day",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 513,
+   "amount": 513,
+   "planned_review": false
+  },
+  {
+   "description": "Minor Procedure Room",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 3376,
+   "amount": 3376,
+   "planned_review": false
+  },
+  {
+   "description": "Tab. Augmentin 625",
+   "category": "medicine",
+   "qty": 12,
+   "rate": 23,
+   "amount": 276,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 20709,
+ "expected_payable": 19673.55,
+ "layout": "plain"
+}

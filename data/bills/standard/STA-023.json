@@ -1,0 +1,104 @@
+{
+ "bill_no": "STA-023",
+ "patient": "Test Patient 23",
+ "admitted": "2026-03-09",
+ "discharged": "2026-03-14",
+ "diagnosis": "Fracture of left tibia",
+ "sum_insured": 500000,
+ "balance": 40000,
+ "policy_start": "2023-04-08",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 5,
+   "rate": 10300,
+   "amount": 51500,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 1,
+   "rate": 822,
+   "amount": 822,
+   "planned_review": false
+  },
+  {
+   "description": "Pharmacy Charges",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 11643,
+   "amount": 11643,
+   "planned_review": false
+  },
+  {
+   "description": "MRI Scan",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 7693,
+   "amount": 7693,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 3135,
+   "amount": 3135,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Blades",
+   "category": "list3",
+   "qty": 4,
+   "rate": 91,
+   "amount": 364,
+   "planned_review": false
+  },
+  {
+   "description": "Thermometer",
+   "category": "list1",
+   "qty": 1,
+   "rate": 203,
+   "amount": 203,
+   "planned_review": false
+  },
+  {
+   "description": "Operation Theatre Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 10742,
+   "amount": 10742,
+   "planned_review": false
+  },
+  {
+   "description": "Telephone Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 263,
+   "amount": 263,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Charges",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 454,
+   "amount": 454,
+   "planned_review": false
+  },
+  {
+   "description": "Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 509,
+   "amount": 509,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 87328,
+ "expected_payable": 38000.0,
+ "layout": "plain"
+}

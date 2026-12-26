@@ -1,0 +1,88 @@
+{
+ "bill_no": "STA-013",
+ "patient": "Test Patient 13",
+ "admitted": "2026-01-02",
+ "discharged": "2026-01-04",
+ "diagnosis": "Dengue fever",
+ "sum_insured": 500000,
+ "balance": 500000,
+ "policy_start": "2023-05-02",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 2,
+   "rate": 6600,
+   "amount": 13200,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 1,
+   "rate": 1383,
+   "amount": 1383,
+   "planned_review": false
+  },
+  {
+   "description": "Pharmacy Charges",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 9404,
+   "amount": 9404,
+   "planned_review": false
+  },
+  {
+   "description": "ECG",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 381,
+   "amount": 762,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Blades",
+   "category": "list3",
+   "qty": 4,
+   "rate": 86,
+   "amount": 344,
+   "planned_review": false
+  },
+  {
+   "description": "Dressing Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 341,
+   "amount": 341,
+   "planned_review": false
+  },
+  {
+   "description": "Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 717,
+   "amount": 717,
+   "planned_review": false
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 6,
+   "rate": 193,
+   "amount": 1158,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1588,
+   "amount": 1588,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 28897,
+ "expected_payable": 23254.73,
+ "layout": "grouped"
+}

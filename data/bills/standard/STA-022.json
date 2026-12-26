@@ -1,0 +1,104 @@
+{
+ "bill_no": "STA-022",
+ "patient": "Test Patient 22",
+ "admitted": "2026-08-18",
+ "discharged": "2026-08-20",
+ "diagnosis": "Dengue fever",
+ "sum_insured": 100000,
+ "balance": 40000,
+ "policy_start": "2023-04-06",
+ "problem": "duplicate",
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 2,
+   "rate": 1000,
+   "amount": 2000,
+   "planned_review": false
+  },
+  {
+   "description": "ICU Charges",
+   "category": "icu",
+   "qty": 1,
+   "rate": 10000,
+   "amount": 10000,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 1,
+   "rate": 1082,
+   "amount": 1082,
+   "planned_review": false
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 2,
+   "rate": 167,
+   "amount": 334,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 867,
+   "amount": 867,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1270,
+   "amount": 1270,
+   "planned_review": false
+  },
+  {
+   "description": "ECG",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 330,
+   "amount": 330,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Charges",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 488,
+   "amount": 488,
+   "planned_review": false
+  },
+  {
+   "description": "Housekeeping Charges",
+   "category": "list2",
+   "qty": 1,
+   "rate": 501,
+   "amount": 501,
+   "planned_review": false
+  },
+  {
+   "description": "Implant - Titanium Plate",
+   "category": "implant",
+   "qty": 1,
+   "rate": 26677,
+   "amount": 26677,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 867,
+   "amount": 867,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 44416,
+ "expected_payable": null,
+ "layout": "grouped"
+}

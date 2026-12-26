@@ -1,0 +1,88 @@
+{
+ "bill_no": "STA-019",
+ "patient": "Test Patient 19",
+ "admitted": "2026-03-12",
+ "discharged": "2026-03-17",
+ "diagnosis": "Fracture of left tibia",
+ "sum_insured": 200000,
+ "balance": 100000,
+ "policy_start": "2022-06-20",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 5,
+   "rate": 3900,
+   "amount": 19500,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 1,
+   "rate": 1156,
+   "amount": 1156,
+   "planned_review": false
+  },
+  {
+   "description": "Pharmacy Charges",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 12244,
+   "amount": 12244,
+   "planned_review": false
+  },
+  {
+   "description": "ECG",
+   "category": "diagnostics",
+   "qty": 3,
+   "rate": 368,
+   "amount": 1104,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Charges",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 377,
+   "amount": 377,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Blades",
+   "category": "list3",
+   "qty": 2,
+   "rate": 144,
+   "amount": 288,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 3226,
+   "amount": 3226,
+   "planned_review": false
+  },
+  {
+   "description": "Dressing Charges",
+   "category": "procedure",
+   "qty": 2,
+   "rate": 446,
+   "amount": 892,
+   "planned_review": false
+  },
+  {
+   "description": "Attendant Charges",
+   "category": "list1",
+   "qty": 2,
+   "rate": 636,
+   "amount": 1272,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 40059,
+ "expected_payable": 35682.95,
+ "layout": "grouped"
+}

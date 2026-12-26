@@ -1,0 +1,112 @@
+{
+ "bill_no": "UNS-018",
+ "patient": "Test Patient 18",
+ "admitted": "2026-04-16",
+ "discharged": "2026-04-19",
+ "diagnosis": "Dengue fever",
+ "sum_insured": 500000,
+ "balance": 250000,
+ "policy_start": "2023-10-30",
+ "problem": "two_room_rates",
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 3,
+   "rate": 7600,
+   "amount": 22800,
+   "planned_review": false
+  },
+  {
+   "description": "Room Rent - Deluxe Room",
+   "category": "room",
+   "qty": 1,
+   "rate": 9100,
+   "amount": 9100,
+   "planned_review": false
+  },
+  {
+   "description": "RMO Round Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 330,
+   "amount": 330,
+   "planned_review": true
+  },
+  {
+   "description": "Drugs & Disposables",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 6819,
+   "amount": 6819,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 6949,
+   "amount": 6949,
+   "planned_review": false
+  },
+  {
+   "description": "Welcome / Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 690,
+   "amount": 690,
+   "planned_review": false
+  },
+  {
+   "description": "Tab. Augmentin 625",
+   "category": "medicine",
+   "qty": 3,
+   "rate": 24,
+   "amount": 72,
+   "planned_review": false
+  },
+  {
+   "description": "Dr. visit - ortho",
+   "category": "professional",
+   "qty": 4,
+   "rate": 1221,
+   "amount": 4884,
+   "planned_review": true
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 3025,
+   "amount": 3025,
+   "planned_review": false
+  },
+  {
+   "description": "Urine Container",
+   "category": "list4",
+   "qty": 1,
+   "rate": 29,
+   "amount": 29,
+   "planned_review": true
+  },
+  {
+   "description": "Gauze swab 10x10",
+   "category": "list3",
+   "qty": 7,
+   "rate": 27,
+   "amount": 189,
+   "planned_review": true
+  },
+  {
+   "description": "Nursing Care per day",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 759,
+   "amount": 759,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 55646,
+ "expected_payable": null,
+ "layout": "ruled"
+}

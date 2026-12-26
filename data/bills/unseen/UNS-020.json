@@ -1,0 +1,88 @@
+{
+ "bill_no": "UNS-020",
+ "patient": "Test Patient 20",
+ "admitted": "2026-10-18",
+ "discharged": "2026-10-20",
+ "diagnosis": "Acute gastroenteritis",
+ "sum_insured": 300000,
+ "balance": 40000,
+ "policy_start": "2023-09-20",
+ "problem": "scanned",
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 2,
+   "rate": 4300,
+   "amount": 8600,
+   "planned_review": false
+  },
+  {
+   "description": "Physiotherapist Session",
+   "category": "professional",
+   "qty": 2,
+   "rate": 791,
+   "amount": 1582,
+   "planned_review": false
+  },
+  {
+   "description": "Drugs & Disposables",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 3317,
+   "amount": 3317,
+   "planned_review": false
+  },
+  {
+   "description": "Haemogram",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 470,
+   "amount": 940,
+   "planned_review": false
+  },
+  {
+   "description": "Gloves Exam (pair)",
+   "category": "list1",
+   "qty": 4,
+   "rate": 39,
+   "amount": 156,
+   "planned_review": false
+  },
+  {
+   "description": "RMO Round Charges",
+   "category": "professional",
+   "qty": 3,
+   "rate": 449,
+   "amount": 1347,
+   "planned_review": false
+  },
+  {
+   "description": "DHS Plate with Screws",
+   "category": "implant",
+   "qty": 1,
+   "rate": 18030,
+   "amount": 18030,
+   "planned_review": false
+  },
+  {
+   "description": "Welcome / Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 682,
+   "amount": 682,
+   "planned_review": false
+  },
+  {
+   "description": "N95 Mask",
+   "category": "list1",
+   "qty": 1,
+   "rate": 65,
+   "amount": 65,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 34719,
+ "expected_payable": null,
+ "layout": "ruled"
+}

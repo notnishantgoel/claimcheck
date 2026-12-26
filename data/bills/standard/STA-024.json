@@ -1,0 +1,112 @@
+{
+ "bill_no": "STA-024",
+ "patient": "Test Patient 24",
+ "admitted": "2026-03-03",
+ "discharged": "2026-03-06",
+ "diagnosis": "Acute gastroenteritis",
+ "sum_insured": 300000,
+ "balance": 300000,
+ "policy_start": "2022-08-20",
+ "problem": "bad_multiplication",
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 3,
+   "rate": 10000,
+   "amount": 30000,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 2,
+   "rate": 1298,
+   "amount": 2596,
+   "planned_review": false
+  },
+  {
+   "description": "Pharmacy Charges",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 6414,
+   "amount": 6414,
+   "planned_review": false
+  },
+  {
+   "description": "Laboratory Investigations",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 5206,
+   "amount": 5206,
+   "planned_review": false
+  },
+  {
+   "description": "Dressing Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 618,
+   "amount": 618,
+   "planned_review": false
+  },
+  {
+   "description": "Housekeeping Charges",
+   "category": "list2",
+   "qty": 1,
+   "rate": 407,
+   "amount": 407,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Gloves",
+   "category": "list1",
+   "qty": 9,
+   "rate": 59,
+   "amount": 531,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Blades",
+   "category": "list3",
+   "qty": 1,
+   "rate": 106,
+   "amount": 106,
+   "planned_review": false
+  },
+  {
+   "description": "Implant - Titanium Plate",
+   "category": "implant",
+   "qty": 1,
+   "rate": 18930,
+   "amount": 18930,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 9536,
+   "amount": 9536,
+   "planned_review": false
+  },
+  {
+   "description": "Infusion Pump Charges",
+   "category": "list4",
+   "qty": 1,
+   "rate": 734,
+   "amount": 734,
+   "planned_review": false
+  },
+  {
+   "description": "Syrup Paracetamol",
+   "category": "medicine",
+   "qty": 3,
+   "rate": 120,
+   "amount": 460,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 75538,
+ "expected_payable": null,
+ "layout": "ruled"
+}

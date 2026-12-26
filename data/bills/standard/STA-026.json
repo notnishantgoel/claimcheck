@@ -1,0 +1,80 @@
+{
+ "bill_no": "STA-026",
+ "patient": "Test Patient 26",
+ "admitted": "2026-08-27",
+ "discharged": "2026-08-31",
+ "diagnosis": "Acute gastroenteritis",
+ "sum_insured": 500000,
+ "balance": 500000,
+ "policy_start": "2024-02-05",
+ "problem": "mystery_item",
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 4,
+   "rate": 6400,
+   "amount": 25600,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 4822,
+   "amount": 4822,
+   "planned_review": false
+  },
+  {
+   "description": "Pharmacy Charges",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 5573,
+   "amount": 5573,
+   "planned_review": false
+  },
+  {
+   "description": "Laboratory Investigations",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 4232,
+   "amount": 4232,
+   "planned_review": false
+  },
+  {
+   "description": "MRI Scan",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 8796,
+   "amount": 8796,
+   "planned_review": false
+  },
+  {
+   "description": "Nursing Charges",
+   "category": "nursing",
+   "qty": 1,
+   "rate": 451,
+   "amount": 451,
+   "planned_review": false
+  },
+  {
+   "description": "Thermometer",
+   "category": "list1",
+   "qty": 1,
+   "rate": 192,
+   "amount": 192,
+   "planned_review": false
+  },
+  {
+   "description": "Package Difference",
+   "category": "unknown",
+   "qty": 1,
+   "rate": 2500,
+   "amount": 2500,
+   "planned_review": true
+  }
+ ],
+ "printed_total": 52166,
+ "expected_payable": null,
+ "layout": "plain"
+}

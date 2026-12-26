@@ -1,0 +1,72 @@
+{
+ "bill_no": "STA-031",
+ "patient": "Test Patient 31",
+ "admitted": "2026-03-03",
+ "discharged": "2026-03-07",
+ "diagnosis": "Community acquired pneumonia",
+ "sum_insured": 500000,
+ "balance": 500000,
+ "policy_start": "2022-12-24",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 4,
+   "rate": 4100,
+   "amount": 16400,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 3,
+   "rate": 1110,
+   "amount": 3330,
+   "planned_review": false
+  },
+  {
+   "description": "Pharmacy Charges",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 17397,
+   "amount": 17397,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 551,
+   "amount": 551,
+   "planned_review": false
+  },
+  {
+   "description": "Implant - Titanium Plate",
+   "category": "implant",
+   "qty": 1,
+   "rate": 32701,
+   "amount": 32701,
+   "planned_review": false
+  },
+  {
+   "description": "Thermometer",
+   "category": "list1",
+   "qty": 1,
+   "rate": 172,
+   "amount": 172,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1984,
+   "amount": 1984,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 72535,
+ "expected_payable": 68744.85,
+ "layout": "grouped"
+}

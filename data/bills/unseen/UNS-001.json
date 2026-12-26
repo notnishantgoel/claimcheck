@@ -1,0 +1,80 @@
+{
+ "bill_no": "UNS-001",
+ "patient": "Test Patient 01",
+ "admitted": "2026-02-12",
+ "discharged": "2026-02-18",
+ "diagnosis": "Community acquired pneumonia",
+ "sum_insured": 300000,
+ "balance": 40000,
+ "policy_start": "2023-11-16",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 6,
+   "rate": 7700,
+   "amount": 46200,
+   "planned_review": false
+  },
+  {
+   "description": "Dr. visit - ortho",
+   "category": "professional",
+   "qty": 4,
+   "rate": 1037,
+   "amount": 4148,
+   "planned_review": false
+  },
+  {
+   "description": "Tab. Augmentin 625",
+   "category": "medicine",
+   "qty": 14,
+   "rate": 29,
+   "amount": 406,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 5198,
+   "amount": 5198,
+   "planned_review": false
+  },
+  {
+   "description": "Pt Attender Food",
+   "category": "list1",
+   "qty": 2,
+   "rate": 408,
+   "amount": 816,
+   "planned_review": false
+  },
+  {
+   "description": "Gauze swab 10x10",
+   "category": "list3",
+   "qty": 9,
+   "rate": 23,
+   "amount": 207,
+   "planned_review": false
+  },
+  {
+   "description": "2D Echo Doppler",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 2548,
+   "amount": 2548,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 3163,
+   "amount": 3163,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 62686,
+ "expected_payable": 38000.0,
+ "layout": "grouped"
+}

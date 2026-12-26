@@ -1,0 +1,88 @@
+{
+ "bill_no": "STA-034",
+ "patient": "Test Patient 34",
+ "admitted": "2026-05-26",
+ "discharged": "2026-06-01",
+ "diagnosis": "Acute appendicitis",
+ "sum_insured": 200000,
+ "balance": 40000,
+ "policy_start": "2026-05-14",
+ "problem": "first_30_days",
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 6,
+   "rate": 7900,
+   "amount": 47400,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 2,
+   "rate": 1222,
+   "amount": 2444,
+   "planned_review": false
+  },
+  {
+   "description": "Pharmacy Charges",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 16208,
+   "amount": 16208,
+   "planned_review": false
+  },
+  {
+   "description": "ECG",
+   "category": "diagnostics",
+   "qty": 3,
+   "rate": 363,
+   "amount": 1089,
+   "planned_review": false
+  },
+  {
+   "description": "Housekeeping Charges",
+   "category": "list2",
+   "qty": 1,
+   "rate": 237,
+   "amount": 237,
+   "planned_review": false
+  },
+  {
+   "description": "Surgeon Fee",
+   "category": "professional",
+   "qty": 1,
+   "rate": 26641,
+   "amount": 26641,
+   "planned_review": false
+  },
+  {
+   "description": "Registration Charges",
+   "category": "list4",
+   "qty": 1,
+   "rate": 227,
+   "amount": 227,
+   "planned_review": false
+  },
+  {
+   "description": "Telephone Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 110,
+   "amount": 110,
+   "planned_review": false
+  },
+  {
+   "description": "Tab Paracetamol 650mg",
+   "category": "medicine",
+   "qty": 11,
+   "rate": 6,
+   "amount": 66,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 94422,
+ "expected_payable": null,
+ "layout": "grouped"
+}

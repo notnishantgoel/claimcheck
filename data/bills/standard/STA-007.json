@@ -1,0 +1,96 @@
+{
+ "bill_no": "STA-007",
+ "patient": "Test Patient 07",
+ "admitted": "2026-08-08",
+ "discharged": "2026-08-13",
+ "diagnosis": "Acute appendicitis",
+ "sum_insured": 300000,
+ "balance": 40000,
+ "policy_start": "2023-11-07",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Room Rent - Private",
+   "category": "room",
+   "qty": 5,
+   "rate": 7100,
+   "amount": 35500,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 1,
+   "rate": 1328,
+   "amount": 1328,
+   "planned_review": false
+  },
+  {
+   "description": "Pharmacy Charges",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 16465,
+   "amount": 16465,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 630,
+   "amount": 630,
+   "planned_review": false
+  },
+  {
+   "description": "ECG",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 486,
+   "amount": 972,
+   "planned_review": false
+  },
+  {
+   "description": "Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 691,
+   "amount": 691,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 3053,
+   "amount": 3053,
+   "planned_review": false
+  },
+  {
+   "description": "Infusion Pump Charges",
+   "category": "list4",
+   "qty": 1,
+   "rate": 824,
+   "amount": 824,
+   "planned_review": false
+  },
+  {
+   "description": "Dressing Charges",
+   "category": "procedure",
+   "qty": 3,
+   "rate": 342,
+   "amount": 1026,
+   "planned_review": false
+  },
+  {
+   "description": "Telephone Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 179,
+   "amount": 179,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 60668,
+ "expected_payable": 38000.0,
+ "layout": "grouped"
+}

@@ -1,0 +1,96 @@
+{
+ "bill_no": "STA-040",
+ "patient": "Test Patient 40",
+ "admitted": "2026-09-10",
+ "discharged": "2026-09-14",
+ "diagnosis": "Fracture of left tibia",
+ "sum_insured": 100000,
+ "balance": 100000,
+ "policy_start": "2023-05-15",
+ "problem": "scanned",
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 4,
+   "rate": 1100,
+   "amount": 4400,
+   "planned_review": false
+  },
+  {
+   "description": "ICU Charges",
+   "category": "icu",
+   "qty": 2,
+   "rate": 13000,
+   "amount": 26000,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 3,
+   "rate": 982,
+   "amount": 2946,
+   "planned_review": false
+  },
+  {
+   "description": "Tab Paracetamol 650mg",
+   "category": "medicine",
+   "qty": 10,
+   "rate": 4,
+   "amount": 40,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 2,
+   "rate": 596,
+   "amount": 1192,
+   "planned_review": false
+  },
+  {
+   "description": "Telephone Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 107,
+   "amount": 107,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance Charges",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1395,
+   "amount": 1395,
+   "planned_review": false
+  },
+  {
+   "description": "Implant - Titanium Plate",
+   "category": "implant",
+   "qty": 1,
+   "rate": 16169,
+   "amount": 16169,
+   "planned_review": false
+  },
+  {
+   "description": "Dressing Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 775,
+   "amount": 775,
+   "planned_review": false
+  },
+  {
+   "description": "Infusion Pump Charges",
+   "category": "list4",
+   "qty": 2,
+   "rate": 419,
+   "amount": 838,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 53862,
+ "expected_payable": null,
+ "layout": "ruled"
+}

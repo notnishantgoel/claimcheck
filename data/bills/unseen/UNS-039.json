@@ -1,0 +1,96 @@
+{
+ "bill_no": "UNS-039",
+ "patient": "Test Patient 39",
+ "admitted": "2026-09-26",
+ "discharged": "2026-10-01",
+ "diagnosis": "Fracture of left tibia",
+ "sum_insured": 200000,
+ "balance": 200000,
+ "policy_start": "2023-03-06",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Bed Charges - General Ward",
+   "category": "room",
+   "qty": 5,
+   "rate": 3200,
+   "amount": 16000,
+   "planned_review": false
+  },
+  {
+   "description": "RMO Round Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 543,
+   "amount": 543,
+   "planned_review": false
+  },
+  {
+   "description": "Inj. Pantop 40",
+   "category": "medicine",
+   "qty": 2,
+   "rate": 66,
+   "amount": 132,
+   "planned_review": false
+  },
+  {
+   "description": "CECT Abdomen",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 7937,
+   "amount": 7937,
+   "planned_review": false
+  },
+  {
+   "description": "Welcome / Admission Kit",
+   "category": "list2",
+   "qty": 1,
+   "rate": 529,
+   "amount": 529,
+   "planned_review": false
+  },
+  {
+   "description": "Ambulance pick-up",
+   "category": "ambulance",
+   "qty": 1,
+   "rate": 1626,
+   "amount": 1626,
+   "planned_review": false
+  },
+  {
+   "description": "Regn. Fee",
+   "category": "list4",
+   "qty": 1,
+   "rate": 125,
+   "amount": 125,
+   "planned_review": false
+  },
+  {
+   "description": "Suturing Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 1321,
+   "amount": 1321,
+   "planned_review": false
+  },
+  {
+   "description": "Bard Parker Blade No. 15",
+   "category": "list3",
+   "qty": 3,
+   "rate": 60,
+   "amount": 180,
+   "planned_review": false
+  },
+  {
+   "description": "2D Echo Doppler",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 2590,
+   "amount": 2590,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 30983,
+ "expected_payable": 29433.85,
+ "layout": "ruled"
+}

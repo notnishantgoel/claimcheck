@@ -1,0 +1,80 @@
+{
+ "bill_no": "STA-001",
+ "patient": "Test Patient 01",
+ "admitted": "2026-09-28",
+ "discharged": "2026-10-03",
+ "diagnosis": "Acute appendicitis",
+ "sum_insured": 500000,
+ "balance": 500000,
+ "policy_start": "2023-02-12",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 5,
+   "rate": 4300,
+   "amount": 21500,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 8877,
+   "amount": 8877,
+   "planned_review": false
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 8,
+   "rate": 257,
+   "amount": 2056,
+   "planned_review": false
+  },
+  {
+   "description": "X-Ray Chest PA View",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 825,
+   "amount": 825,
+   "planned_review": false
+  },
+  {
+   "description": "Operation Theatre Charges",
+   "category": "procedure",
+   "qty": 1,
+   "rate": 7168,
+   "amount": 7168,
+   "planned_review": false
+  },
+  {
+   "description": "Attendant Charges",
+   "category": "list1",
+   "qty": 1,
+   "rate": 607,
+   "amount": 607,
+   "planned_review": false
+  },
+  {
+   "description": "Implant - Titanium Plate",
+   "category": "implant",
+   "qty": 1,
+   "rate": 33383,
+   "amount": 33383,
+   "planned_review": false
+  },
+  {
+   "description": "Registration Charges",
+   "category": "list4",
+   "qty": 1,
+   "rate": 527,
+   "amount": 527,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 74943,
+ "expected_payable": 70619.2,
+ "layout": "grouped"
+}

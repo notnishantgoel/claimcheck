@@ -1,0 +1,104 @@
+{
+ "bill_no": "STA-005",
+ "patient": "Test Patient 05",
+ "admitted": "2026-08-18",
+ "discharged": "2026-08-21",
+ "diagnosis": "Dengue fever",
+ "sum_insured": 100000,
+ "balance": 100000,
+ "policy_start": "2023-09-08",
+ "problem": null,
+ "lines": [
+  {
+   "description": "Semi Private Ward",
+   "category": "room",
+   "qty": 3,
+   "rate": 3100,
+   "amount": 9300,
+   "planned_review": false
+  },
+  {
+   "description": "Anaesthetist Charges",
+   "category": "professional",
+   "qty": 1,
+   "rate": 4755,
+   "amount": 4755,
+   "planned_review": false
+  },
+  {
+   "description": "Inj Ceftriaxone 1g",
+   "category": "medicine",
+   "qty": 3,
+   "rate": 205,
+   "amount": 615,
+   "planned_review": false
+  },
+  {
+   "description": "MRI Scan",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 7416,
+   "amount": 7416,
+   "planned_review": false
+  },
+  {
+   "description": "Laboratory Investigations",
+   "category": "diagnostics",
+   "qty": 1,
+   "rate": 4789,
+   "amount": 4789,
+   "planned_review": false
+  },
+  {
+   "description": "Consultant Visit",
+   "category": "professional",
+   "qty": 3,
+   "rate": 634,
+   "amount": 1902,
+   "planned_review": false
+  },
+  {
+   "description": "Cotton and Gauze",
+   "category": "list3",
+   "qty": 1,
+   "rate": 346,
+   "amount": 346,
+   "planned_review": false
+  },
+  {
+   "description": "Pharmacy Charges",
+   "category": "medicine",
+   "qty": 1,
+   "rate": 8224,
+   "amount": 8224,
+   "planned_review": false
+  },
+  {
+   "description": "Implant - Titanium Plate",
+   "category": "implant",
+   "qty": 1,
+   "rate": 16932,
+   "amount": 16932,
+   "planned_review": false
+  },
+  {
+   "description": "Thermometer",
+   "category": "list1",
+   "qty": 1,
+   "rate": 244,
+   "amount": 244,
+   "planned_review": false
+  },
+  {
+   "description": "Surgical Gloves",
+   "category": "list1",
+   "qty": 12,
+   "rate": 87,
+   "amount": 1044,
+   "planned_review": false
+  }
+ ],
+ "printed_total": 55567,
+ "expected_payable": 46069.36,
+ "layout": "plain"
+}
