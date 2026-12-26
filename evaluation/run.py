@@ -15,17 +15,18 @@ sys.path.insert(0, str(ROOT))
 
 from claimcheck.classify import classify  # noqa: E402
 from claimcheck.engine import LABELS, Cover, check  # noqa: E402
+from claimcheck.model import read
 from claimcheck.reader import read_bill  # noqa: E402
 
 
-def measure(folder, first=1, last=999, learned=None):
+def measure(folder, first=1, last=999, learned=None, reader=None):
     n, wrong, missed_read, times = Counter(), [], [], []
     for path in sorted(folder.glob("*.json"))[first - 1:last]:
         truth = json.loads(path.read_text())
         start = time.perf_counter()
         bill = read_bill(path.with_suffix(".pdf"))
         cover = Cover(truth["sum_insured"] * 100, truth["balance"] * 100, date.fromisoformat(truth["policy_start"]))
-        result = check(bill, cover, learned=learned)
+        result = check(bill, cover, learned=learned, reader=reader)
         times.append(time.perf_counter() - start)
         n["bills"] += 1
         problem = truth["problem"]
@@ -90,11 +91,15 @@ def reviewed_wordings(folder, first, last):
 def main():
     report = {}
     unseen = ROOT / "data" / "bills" / "unseen"
+    learned = reviewed_wordings(unseen, 1, 20)
+    standard = ROOT / "data" / "bills" / "standard"
     runs = {
-        "standard wording": (ROOT / "data" / "bills" / "standard", 1, 40, None),
-        "unseen wording, bills 1-20": (unseen, 1, 20, None),
-        "unseen wording, bills 21-40, nothing learned": (unseen, 21, 40, None),
-        "unseen wording, bills 21-40, after a reviewer handled bills 1-20": (unseen, 21, 40, reviewed_wordings(unseen, 1, 20)),
+        "everyday wording, rules only": (standard, 1, 40),
+        "everyday wording, rules and model": (standard, 1, 40, None, read),
+        "new wording, rules only": (unseen, 1, 40),
+        "new wording, rules and model": (unseen, 1, 40, None, read),
+        "new wording, bills 21-40, rules and model": (unseen, 21, 40, None, read),
+        "new wording, bills 21-40, rules, model and reviewer memory from bills 1-20": (unseen, 21, 40, learned, read),
     }
     for name, arguments in runs.items():
         numbers, wrong, missed = measure(*arguments)

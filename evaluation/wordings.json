@@ -1,0 +1,82 @@
+{
+ "wordings": 898,
+ "model top guess right": 805,
+ "rules only": {
+  "right": 294,
+  "held": 586,
+  "wrong": 18
+ },
+ "rules only by category": {
+  "list1": {
+   "right": 1,
+   "held": 9
+  },
+  "list2": {
+   "held": 8,
+   "wrong": 1
+  },
+  "list3": {
+   "held": 5,
+   "wrong": 1
+  },
+  "list4": {
+   "held": 3
+  },
+  "implant": {
+   "held": 6
+  },
+  "diagnostics": {
+   "held": 139,
+   "right": 20
+  },
+  "procedure": {
+   "held": 382,
+   "wrong": 16
+  },
+  "medicine": {
+   "right": 273,
+   "held": 34
+  }
+ },
+ "rules and model": {
+  "right": 598,
+  "held": 287,
+  "wrong": 13
+ },
+ "rules and model by category": {
+  "list1": {
+   "right": 1,
+   "held": 9
+  },
+  "list2": {
+   "held": 8,
+   "wrong": 1
+  },
+  "list3": {
+   "held": 4,
+   "wrong": 1,
+   "right": 1
+  },
+  "list4": {
+   "held": 3
+  },
+  "implant": {
+   "wrong": 1,
+   "held": 3,
+   "right": 2
+  },
+  "diagnostics": {
+   "right": 123,
+   "held": 36
+  },
+  "procedure": {
+   "held": 208,
+   "wrong": 10,
+   "right": 180
+  },
+  "medicine": {
+   "right": 291,
+   "held": 16
+  }
+ }
+}

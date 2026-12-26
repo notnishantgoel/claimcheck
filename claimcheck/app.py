@@ -13,13 +13,23 @@ from fastapi import FastAPI, Form, HTTPException, UploadFile
 from fastapi.responses import FileResponse
 from pydantic import BaseModel
 
+from .classify import classify
 from .engine import LABELS, POLICY, Cover, check
+from .model import read
 from .reader import Bill, Line, read_bill
 from .store import Store
 
 app = FastAPI(title="ClaimCheck")
 store = Store(os.environ.get("CLAIMCHECK_DB", "claimcheck.db"))
 MAX_BYTES = 5_000_000
+
+
+def careful_read(descriptions):
+    """Rules and model. If the model can't load, use the rules alone and hold more lines."""
+    try:
+        return read(descriptions)
+    except (OSError, RuntimeError, ImportError):
+        return [classify(text) for text in descriptions]
 
 
 class Decision(BaseModel):
@@ -42,7 +52,7 @@ def load(claim_id):
     cover = Cover(cover["sum_insured"], cover["balance"], date.fromisoformat(cover["policy_start"]))
     decisions = store.decisions(claim_id)
     result = check(bill, cover, {int(k): v for k, v in decisions.items() if k.isdigit()},
-                   {k: v["action"] for k, v in decisions.items() if not k.isdigit()}, store.learned(claim_id))
+                   {k: v["action"] for k, v in decisions.items() if not k.isdigit()}, store.learned(claim_id), careful_read)
     return row, bill, cover, result
 
 
@@ -107,7 +117,7 @@ def decide(claim_id: int, decision: Decision):
             raise HTTPException(400, "Unknown line or action.")
         choice = {"action": decision.action, "value": decision.value}
         try:
-            check(bill, cover, {line.number: choice})
+            check(bill, cover, {line.number: choice}, reader=careful_read)
         except (ValueError, TypeError) as error:
             raise HTTPException(400, str(error)) from error
         before = result.verdicts[line.number - 1]

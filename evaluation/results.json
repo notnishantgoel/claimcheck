@@ -1,5 +1,5 @@
 {
- "standard wording": {
+ "everyday wording, rules only": {
   "numbers": {
    "bills": 40,
    "lines": 371,
@@ -18,41 +18,77 @@
   "mistakes": [],
   "misread": []
  },
- "unseen wording, bills 1-20": {
+ "everyday wording, rules and model": {
   "numbers": {
-   "bills": 20,
-   "lines": 193,
-   "read": 193,
-   "auto": 97,
-   "sent_to_person": 96,
-   "sent_needlessly": 87,
-   "clean": 10,
-   "planned": 10,
-   "caught": 10,
+   "bills": 40,
+   "lines": 371,
+   "read": 371,
+   "auto": 348,
+   "clean": 20,
+   "finished_alone": 16,
+   "payable_right": 16,
+   "sent_to_person": 23,
+   "sent_needlessly": 7,
+   "planned": 20,
+   "caught": 20,
    "auto_wrong": 0,
    "median_ms": 24
   },
   "mistakes": [],
   "misread": []
  },
- "unseen wording, bills 21-40, nothing learned": {
+ "new wording, rules only": {
   "numbers": {
-   "bills": 20,
-   "lines": 190,
-   "read": 190,
-   "auto": 106,
-   "sent_to_person": 84,
-   "sent_needlessly": 77,
-   "clean": 10,
-   "planned": 10,
-   "caught": 10,
+   "bills": 40,
+   "lines": 383,
+   "read": 383,
+   "auto": 203,
+   "sent_to_person": 180,
+   "sent_needlessly": 164,
+   "clean": 20,
+   "planned": 20,
+   "caught": 20,
    "auto_wrong": 0,
-   "median_ms": 22
+   "median_ms": 23
   },
   "mistakes": [],
   "misread": []
  },
- "unseen wording, bills 21-40, after a reviewer handled bills 1-20": {
+ "new wording, rules and model": {
+  "numbers": {
+   "bills": 40,
+   "lines": 383,
+   "read": 383,
+   "auto": 231,
+   "sent_to_person": 152,
+   "sent_needlessly": 136,
+   "clean": 20,
+   "planned": 20,
+   "caught": 20,
+   "auto_wrong": 0,
+   "median_ms": 25
+  },
+  "mistakes": [],
+  "misread": []
+ },
+ "new wording, bills 21-40, rules and model": {
+  "numbers": {
+   "bills": 20,
+   "lines": 190,
+   "read": 190,
+   "auto": 121,
+   "sent_to_person": 69,
+   "sent_needlessly": 62,
+   "clean": 10,
+   "planned": 10,
+   "caught": 10,
+   "auto_wrong": 0,
+   "median_ms": 23
+  },
+  "mistakes": [],
+  "misread": []
+ },
+ "new wording, bills 21-40, rules, model and reviewer memory from bills 1-20": {
   "numbers": {
    "bills": 20,
    "lines": 190,
@@ -66,7 +102,7 @@
    "planned": 10,
    "caught": 10,
    "auto_wrong": 0,
-   "median_ms": 22
+   "median_ms": 23
   },
   "mistakes": [],
   "misread": []

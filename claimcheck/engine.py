@@ -42,6 +42,7 @@ class Verdict:
     allowed: int
     reason: str
     clause: str = ""
+    sorted_by: str = ""  # why it got this category: a phrase, the model or a reviewer
 
 
 @dataclass
@@ -99,17 +100,20 @@ def claim_holds(bill, cover, overrides):
     return [hold for hold in holds if overrides.get(hold["key"]) != "waive"]
 
 
-def check(bill, cover, line_decisions=None, claim_decisions=None, learned=None):
+def check(bill, cover, line_decisions=None, claim_decisions=None, learned=None, reader=None):
     """line_decisions: {line number: {"action": "treat_as"|"reject"|"amount", "value": ...}}
     claim_decisions: {hold key: "waive"|"uphold"}
-    learned: {description in lower case: category} from earlier reviews"""
+    learned: {description in lower case: category} from earlier reviews
+    reader: turns a list of descriptions into [(category, why)]; the wording rules if not given"""
     line_decisions, claim_decisions = line_decisions or {}, claim_decisions or {}
     clauses = POLICY["clauses"]
     result = Result(billed=sum(line.amount for line in bill.lines))
     result.claim_holds = claim_holds(bill, cover, claim_decisions)
     seen = set()
-    for line in bill.lines:
-        verdict = _first_look(line, line_decisions.get(line.number), seen, learned or {})
+    descriptions = [line.description for line in bill.lines]
+    readings = reader(descriptions) if reader else [classify(text) for text in descriptions]
+    for line, reading in zip(bill.lines, readings):
+        verdict = _first_look(line, line_decisions.get(line.number), seen, learned or {}, reading)
         result.verdicts.append(verdict)
 
     _apply_room_rules(bill, cover, result, line_decisions)
@@ -128,13 +132,13 @@ def check(bill, cover, line_decisions=None, claim_decisions=None, learned=None):
     return result
 
 
-def _first_look(line, decision, seen, learned):
+def _first_look(line, decision, seen, learned, reading):
     clauses = POLICY["clauses"]
-    category, why = classify(line.description)
+    category, why = reading
     if category == "unknown" and line.description.lower() in learned:
         category, why = learned[line.description.lower()], "a reviewer classified this wording before"
     verdict = Verdict(line.number, line.description, line.amount, category, "pay", line.amount,
-                      f"Covered as {LABELS.get(category, category)} ({why}).", clauses["hospital_expenses"])
+                      f"Covered as {LABELS.get(category, category)} ({why}).", clauses["hospital_expenses"], why)
 
     def hold(reason, clause=""):
         verdict.status, verdict.allowed, verdict.reason, verdict.clause = "review", 0, reason, clause
@@ -159,6 +163,7 @@ def _first_look(line, decision, seen, learned):
             raise ValueError("Unknown decision.")
         verdict.category = category = value
         verdict.reason = f"Reviewer marked it as {LABELS[value]}."
+        verdict.sorted_by = "reviewer"
     elif line.amount <= 0:
         hold("The amount is zero or negative.")
     elif line.qty * line.rate != line.amount:
